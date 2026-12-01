@@ -5375,131 +5375,29 @@
     "Barca_Studio_News/374065": {
       "at_utc": "2026-11-30T22:56:21.425489+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/374109": {
+      "at_utc": "2026-12-01T11:32:45.474533+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/374108": {
+      "at_utc": "2026-12-01T11:32:45.882552+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/374107": {
+      "at_utc": "2026-12-01T11:32:46.381601+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/374106": {
+      "at_utc": "2026-12-01T11:32:46.849446+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/374105": {
+      "at_utc": "2026-12-01T11:32:47.278139+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/373994": {
-      "post_id": "Barca_Studio_News/373994",
-      "channel": "Barca_Studio_News",
-      "caption": "‏لا إله إلا أنت سبحانك إني كنت من الظالمين\n‏لا إله إلا أنت سبحانك إني كنت من الظالمين\n‏لا إله إلا أنت سبحانك إني كنت من الظالمين",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/373994",
-      "kind": "text",
-      "timestamp": "2026-11-29T23:43:44+00:00",
-      "created_utc": "2026-11-30T01:01:57.308898+00:00"
-    },
-    "Barca_Studio_News/373993": {
-      "post_id": "Barca_Studio_News/373993",
-      "channel": "Barca_Studio_News",
-      "caption": "- تـصبحون علـى خـير 💙 .",
-      "photos": [
-        "https://cdn4.telesco.pe/file/ZC4aPgP_qYKYZeXPVuYpXgh_45tTxByLtIN02XtxNVs-hD-zd8oqtHuI7rLGagnXgXgrhAwL1jUYzM-OIxbA8EFChIlq2W1SEK2-MXOw-1OV_Qg17FJqybYOuNdOwTRolbbg2WEe-sKpznTUMGeHH0FpeyMq5hxL6eg-N6sFQRXlLeFp76oTT1hVwZC0ilVi6ajy9Y0ScQrPazqH8OtP01OKLMt8BiICCzp4vYco4c-hQtz7hQ2l1u0n1xthzuthFFFTU9UO-eEfKfBkaCEitzZigp65txhroWXekjdS8RI0CilHD0l56-oQdMcjgP_E5cUSsT_CUUbtBIs9LiCqvQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/373993",
-      "kind": "photo",
-      "timestamp": "2026-11-29T22:43:15+00:00",
-      "created_utc": "2026-11-30T01:01:57.614237+00:00"
-    },
-    "Barca_Studio_News/373992": {
-      "post_id": "Barca_Studio_News/373992",
-      "channel": "Barca_Studio_News",
-      "caption": "✨✨✨ رسمياً ✨✨✨\nبعيدا عن برشلونة ... كومان يعتنق الإسلام ❤️.",
-      "photos": [
-        "https://cdn4.telesco.pe/file/Bg-4M_N0ytVc89cl_mMf6B6gLU-yPwD_Yl9r5-ZG2VowaQci-SCSiDtVWmeKhKT5CKBluSIZT3CW2GwF6jB9CbujQusdrEr4b_uloPS_HaEe_QtTIR0jIDKtJdfdyT8CQY6hWaHfbLl88r8TrjgHjOObN728p7VdZZg6eI9RA-9QpwMNPAoJqHn3njG4yTYeSdzvkTnGNa5B3rIweQpSC66gKvzbm4wNoNzHe4LduVnLCHhmJmcJcu9WIRZngawDD3oYMXmAj_XmRPhJibhyfPwZw1cJwisEmKvV8iC9wu496QctlKsSsKAbk82y63r5iV5t5L998yRHBqSvOsBERQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/373992",
-      "kind": "photo",
-      "timestamp": "2026-11-29T22:28:34+00:00",
-      "created_utc": "2026-11-30T01:01:57.923263+00:00"
-    },
-    "Barca_Studio_News/373991": {
-      "post_id": "Barca_Studio_News/373991",
-      "channel": "Barca_Studio_News",
-      "caption": "- مازلنا في نوفمبر، 36 مُساهمة تهديفيّة لـ لامين هذا الموسم. \n- حطّم أفضل موسم لـ رودريغو ..\n- حطّم أفضل موسم لـ رافاييل لياو ..\n- حطّم أفضل موسم لـ بوكايو ساكا ..\n- حطّم أفضل موسم لـ كفاراتسيخليا ..\n- حطّم أفضل موسم لـ ماركوس راشفورد ..\n- حطّم موسم فينسيوس الذي ترشّح بسببه للكُرة الذهبية ..",
-      "photos": [
-        "https://cdn4.telesco.pe/file/Tw5dE26rfQmNkqpcD68nXCjsTEnnEIs6J6qjRF8aZDflnkE7ihk5uVIREeknZRR2USe78vrCp0vGLFEKWCt8m8cnd__YBEjJChLw5Vv4votXf2XZVeKRq38OlstlhbVjj2hXGWoraOjvw9COeUR0RaImInKHBLChdaC-P_bLZzOpqzqTVSoY7ntcUOO722nxP_ZB8lzfy75zOG_xFK-BpxvhUONdIRwBs-a0XHqgRl-vgO24iRxTA09BWBRGFtzENz8VzjuUoaTevmgIQQQV17mIt4RdPAl2J5H2lld0Dd03BMVOGEKZAfigDys2AN1LV8jUdnKyA6D8i6b0sjPvdA.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/373991",
-      "kind": "photo",
-      "timestamp": "2026-11-29T21:57:56+00:00",
-      "created_utc": "2026-11-30T01:01:58.238442+00:00"
-    },
-    "Barca_Studio_News/373989": {
-      "post_id": "Barca_Studio_News/373989",
-      "channel": "Barca_Studio_News",
-      "caption": "• 🔴📲 #غـافـي ↫[ 📱 ] :\nنعزز صدارتنا في لا كورونيا في يوم الذكرى الـ127 لتأسيس النادي!\nلنواصل بنفس العقلية!\nفورسا بارسا! 💙❤️\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/ERO6YS9X_f5RH6ucYl7OycB5s4_BOX46g6QfLZPvnDjZUeDb7tWFriLPHxJcVMQ50uVywMYNS7bTn6lbGZs8kjYvOaNrMcETsQYICQOGXotv_rAr7IkyFbvNUTADDC48UkKGOwzByy9u8vhDf6ANWN_bfKyZKVuhdLRMKxPQalzs50l1HYyUlaZfuIIGYyopnGGFXgtGOEbSorqqVzAqBZ3OvLXu-nlsD4FAk4dK5d3kM33H5UKbmruDvhCD6vDPXkDNTLdDK06Iz5cRhUcxxXK-rEDnTZYR8FSr9hSKXsympQSkL0VYPPMjXleRoNC0B3vPAPw51oELc54eI7JmEw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/373989",
-      "kind": "photo",
-      "timestamp": "2026-11-29T20:59:21+00:00",
-      "created_utc": "2026-11-30T01:01:58.875517+00:00"
-    },
-    "Barca_Studio_News/374014": {
-      "post_id": "Barca_Studio_News/374014",
-      "channel": "Barca_Studio_News",
-      "caption": "👥💫",
-      "photos": [
-        "https://cdn4.telesco.pe/file/PQPLrWz-xSWcvpaMubRn1AmmDx9MiyI6bRI8-9HiSB_ki8Wlkd-hHt99_cmgsGfQaRxwQYVDboMMsfNo4Lh2ka-uzL28TdQ5qYT3ByKC1vtp7B-x_KDE8ew-kLurD2wsPkgl0dDHHFOXO6sAlBXJ5Je6tun6jf77aSwIWO3x7WanpuC8gVIo6Ij3IMDl_NTVQuIe9T6NTY9oaxLbIm7cbGk3u8aMg9WOcYi_aNJotvf6Zh3bP4X3tBWW_Gc6mCfhz4tI3fnEVHfcEPmEpyRxVg9chXWCkVdni7zf4X5vXJvHv7uzT7Mr3-F33A69E5P5hBu9dl6wOKCcggr6Jp1x5Q.jpg",
-        "https://cdn4.telesco.pe/file/hom3BNW2oxrQGvNAYT5xkcO2cCaXWDsDhEaIAzALzymWp5RbdruOMSIjtQeWJts2eZyEuHVd7OEY1OtviyUWe6LdpU2JuIZFE9QlNvvt7hWD7e3h6zYpdEkvwk1cYFOgYQz8fvqF7CwMGICMmaU8dSN7DjLTFAeCyKloRx2jo88_VCW5cfJ5keCNd4OYYUgp8TJx9APslqEWSUAv6Xk4Xk8Z3CQTf9kvbf9OuhMTQwWaAlgdig0bzUxLXSEGi_FmDCGoXvoZDbgkFzDFhELMc8LqFbz-NFWey-dF1B8wUVpy3WtBxcBApc5qwB0fQ3wOmkUyM_1n4GQYNXfyfQps7g.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/374014",
-      "kind": "photo",
-      "timestamp": "2026-11-30T08:17:17+00:00",
-      "created_utc": "2026-11-30T09:45:01.778874+00:00"
-    },
-    "Barca_Studio_News/374010": {
-      "post_id": "Barca_Studio_News/374010",
-      "channel": "Barca_Studio_News",
-      "caption": "📸 - النجم رافينيا ☑️🔥\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/FXsEKW1Tr-ts6g-K8D3X9vbi907sU_ouT0UD_c_sYGXtDSyA7DKrGwRRphjCMQRNw-Aj4c8zWInpql4iTtoTFTALoxh9apNLtdfIAaPyQBaENHvHFrvWqpkO7OjKEF1q33ChCcLV2qhIB70-BKNVFsmAT8WpRurmxfnjl55NVd2p5OiEO5csVWIpPu4QskHbNcZaCPCrngD0eq90e1wPIw4Z1KBEplAjjVQkH_QynExKs5zCACeVWORAidwVdK2eiyobWw97TdgHa7c709MMRjGIjrD7O7sGvqDq6kWcxiAbPYveZFOBek29N2mQoQtBWg2GYl61EvgfgHMNZY8NtA.jpg",
-        "https://cdn4.telesco.pe/file/SefFjaF1OWCsQadxq28cXh8lsQwFEYJ_jAq4y4NnTfQv9LHO7PRO0J8xw0vjty7ISjQQfCk-aWJ94f2vP0krggNPxBi3_YJY98PoGCI9xztAtDrWEcVzXmJDmpvXMeUfkLUPq7p3CmFesLT9FrXplCbBjbcqvxmL97UYQdUPqweH8aoqz7PagxjOWU4zCNpoELPJf2Sx4Eh8ZlU6KTnEq42sT8V80M_CQ4VyetEi6B10y7sCeNoXMHc_oYhI6_mtvfUm5NMr5s7Ko5HAyCFP5Vo_Y_1fCAczA5ZaeZFuH9ai_UznU51eMOEFxfrEnqfC82VuHxKJE3t5WLbMuXuLRw.jpg",
-        "https://cdn4.telesco.pe/file/YfyaUfhguOjeAvuH609Jyo07qoYDlK61vZ8ZtTk1R-OU_tWxYyK28Ct4dwn-vTn57c41Q1C31oexvOumSkQLN8cLmzYhR_HDLXzn2JYi1Kdea8EYs7HJcP0xPX8_i7t7P_FPxazNSoNDuxHnWf35gPAGp5M4tnuzNQDt5TLdPFhcvNKM8gelev0YNiu_x2GsZmGGRPXC4tXentwcGgY5-ag25ptyqOTNFL84apcijKcbZt2p0Ctr0jzt-dTtxMPIglMRq91vHnP9C6mb9yTB9IASBmc5ROHgTqTbFh4WMA2rHDQEa7EziZaDySnaDG_BwaJDnafvX4UA73tgg1ZmIg.jpg",
-        "https://cdn4.telesco.pe/file/rXinedX1JI9ROejlqXBCqnJbE0HLOp-j_xalUiMx-kv71xSsqcfnvRs-GIxrfgrGXVw3WKCrf7p6FqoENR43_zgV87UVOUVu6v0_gID9mDulIdwCw51FkWf8USN7MtUfq0O0Ud_5ySDDCwl-bLnBKP-u0mGM0owDkrYXXfJZAm21wGnV-OC0NfzPOxb-DJ-3y3UNT-MUGrpA72Y00tgh4g5NaDh_UNjWdlx8bgzcZV4qhVVGIcor4Gcyeq4TiEL7Z4xrLB1yey_nzk58mKJiKHlCjEAOfwZzZlCFiqZqmsDlgrhfURGIwT04N-k170LY9P9i2205T5HQqHUtkBVwIQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/374010",
-      "kind": "photo",
-      "timestamp": "2026-11-30T08:15:27+00:00",
-      "created_utc": "2026-11-30T09:45:02.096750+00:00"
-    },
-    "Barca_Studio_News/374009": {
-      "post_id": "Barca_Studio_News/374009",
-      "channel": "Barca_Studio_News",
-      "caption": "احصائيات رودري خلال 33 دقيقة فقط!! 🔥\n- لقد عاد فالوقت المناسب 👤☑️",
-      "photos": [
-        "https://cdn4.telesco.pe/file/S1jSB2ovFvFWUVwO7hyeTpU4FKPA9428S-BFK3_8ROX4CSywsOXEo0-DI466riCH5mExZC1Gb6xTyk1iMGssc9dppvcxaquYRf1pkyghDbJUqmEK5fzLm5xQnZy5ZEvqc-Xf7dPOqx2mDM_wu23w5kUjmXMEdMsCigZ-yIENh4LT3VydetQCBgjWi9V_9yaH6YqEwmVgdbbdi2tdQhNT5H176U7tOYpPZVT0dnqxSpqASMTlikHFv2xguQl3zbqJEC3xA1zCyiuO1lfG-7qQaoDtQJNPJQ_HVvjvOCn0H34xZpJfsGbxo10Yjs-8PgKtRJWPkTtjIab-M1xlfAfrWw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/374009",
-      "kind": "photo",
-      "timestamp": "2026-11-30T08:13:21+00:00",
-      "created_utc": "2026-11-30T09:45:02.428203+00:00"
-    },
-    "Barca_Studio_News/374008": {
-      "post_id": "Barca_Studio_News/374008",
-      "channel": "Barca_Studio_News",
-      "caption": "🤵🏻🎙️#دافـيـد_بـيـرنـابـيـو » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n• 💬 غياب فرينكي دي يونغ يُعدّ خسارة كبيرة ومؤثرة للغاية بالنسبة لهانسي فليك 😨!! \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/FdmpB_DSE1HSkOaWSZtflGUoE-gwuXNV_z1GaUUDwaX66m4K7BbHbYGnty-LH9g5wgIiikH3nzsm2EqsnvEfyOJknagtwX5PI44fECMyH_rp4wM7M8YzNntIlku0mwKWHA7WykutGekTTM1ix0QDAnEJTKfFYqpBveQ-pIbfNMv7f855zIkZfZoKshxZxWj_a2xOyD_F8-0CSptbPvjN0K4qDcsFQ2Rfqi8NMPebsRFliJA6oJ1dQWcPy0SMsDV-LXenGTJ8b1hV6-oWHJ9HHriaSFzfuZxXk-W2WQZ6FsYMcYbDo0Aiwjeilefce26k_NS62SObHEjJoRATBFyXiA.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/374008",
-      "kind": "photo",
-      "timestamp": "2026-11-30T08:11:14+00:00",
-      "created_utc": "2026-11-30T09:45:02.733701+00:00"
-    },
-    "Barca_Studio_News/374006": {
-      "post_id": "Barca_Studio_News/374006",
-      "channel": "Barca_Studio_News",
-      "caption": "🚨📑 #خـــبـــر » Corriere dello Sport 🇮🇹\n🔘 • بدأت إدارة ميلان دراسة الصيغة المالية التي تتيح لها إتمام صفقة بحجم بالدي 💣👤 .\n🔘 • برشلونة يُقيّم بالدي بنحو 50 مليون يورو، في حين يبلغ راتبه خمسة ملايين يورو تقريبًا 💰☑️ .\n🔘 • قد تكون الفكرة إعارة مقابل مبلغ مالي، مع خيار الشراء الذي يمكن أن يتحول إلى إلزامي في حال تحقق شروط معينة 🆙🔥 .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/Lad4A75D9FLoearCvp7_TSM46LBsVdzL2Y3tGwwwX5FnI3tY2JD-MumBzTXG8FnRed9VyJoQjfpiDIL01WRh-Mb9jjEurVWYrp1x3iIl9AmBJJ3RkXqklA7QJPflhlztBymi6q9tbH55gsYdAjOCto-Vw6A0HSsOUi9YHx-ANjLJfS6fkP8a_anjzxgRUE91aMD6aQ6e6_WiS3SqvIQiXqYV1OA__ulu-l8OypMvbGEwEvClvhBL9DXpapqY_LrTTGEXaAehIv1-94Q-dpk5qGJ8MkScnrVojgOcfp5yHsHfjXghr21JA1n5JmuylL0ziDxsA7Y-EHEsKLAsk5iWuw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/374006",
-      "kind": "photo",
-      "timestamp": "2026-11-30T08:02:52+00:00",
-      "created_utc": "2026-11-30T09:45:03.371949+00:00"
-    },
     "Barca_Studio_News/374074": {
       "post_id": "Barca_Studio_News/374074",
       "channel": "Barca_Studio_News",
@@ -5564,6 +5462,62 @@
       "kind": "photo",
       "timestamp": "2026-11-30T21:35:39+00:00",
       "created_utc": "2026-11-30T22:56:21.425469+00:00"
+    },
+    "Barca_Studio_News/374109": {
+      "post_id": "Barca_Studio_News/374109",
+      "channel": "Barca_Studio_News",
+      "caption": "•📮📄 #صــحــيــفـــة ↫ 𝖲𝖤𝖱 ⚫⚪\n⚽️- التشكيلة التي جربها سيميوني في المران الأخير\nاوبلاك - ليورنتي - لي نورماند - هانكو - غريمالدو - ج.سيميوني - باريوس - كوكي - بايينا - كانغ ان - الفاريز\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374109",
+      "kind": "text",
+      "timestamp": "2026-12-01T11:18:11+00:00",
+      "created_utc": "2026-12-01T11:32:45.474509+00:00"
+    },
+    "Barca_Studio_News/374108": {
+      "post_id": "Barca_Studio_News/374108",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#انـيـس_مـارتـي » La Vanguardia 🔵⚪\n🔴- دي يونغ متأثر بشدة من الاصابة التي لحقت به 💔\n💬- كان يستمتع مجدداً والجمهور عاد للتصالح معه، واللاعب كان يشعر انه استعاد ثقة هانسي فليك مرة آخرى\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/fLxOOKPAXJpL3hjV7qduqcvPwtayJox0WnRSYXFRhq4wKV6y40xy5U1r_FCwqb4OuthMWY61vWQOFlk2WDdl6hhWmZCpkD5-n-g0wzMAYufDcUcOL3qSTucrShVez7m0lmOJf-xgZt-PpsaTnfDz_NZ36kWL05TW6lMh8BI_xW2m6bfh46IL03XsQGrLiySp-89uQ8GoY0ZIhByewRFSU1K1Fn3VwH4JI77WfJPGVRh_4PchAYCyk1HHWlM0fepbkZ73Ha05OV803GaRMv3YW1Je4Hi8T6V3Kebsyp-wwYuwNu7iSKGcp_hzAOIBHcH0sAAbuDAg7jaLgoIqTzJFkQ.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/374108",
+      "kind": "photo",
+      "timestamp": "2026-12-01T11:17:32+00:00",
+      "created_utc": "2026-12-01T11:32:45.882532+00:00"
+    },
+    "Barca_Studio_News/374107": {
+      "post_id": "Barca_Studio_News/374107",
+      "channel": "Barca_Studio_News",
+      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n⚽️- 11 هدف من اصل اخر 18 هدف سجلها اتلتيكو مدريد على برشلونة اي بنسبة 61% كانت بنفس الطريقة\n🤔- ذلك من خلال الاستغلال المنهجي لخط الدفاع المتقدم الذي يعتمده هانسي فليك\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374107",
+      "kind": "text",
+      "timestamp": "2026-12-01T11:07:06+00:00",
+      "created_utc": "2026-12-01T11:32:46.381580+00:00"
+    },
+    "Barca_Studio_News/374106": {
+      "post_id": "Barca_Studio_News/374106",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#سـيـرجـي_كـابـديـفـيـلا » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n— 💬 أوريان جورين و إيكر رودريغيز يتدربان مع الفريق الأول كذلك سيدخلون قائمة فليك غدا ✅. \n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn1.telesco.pe/file/nU1Wmu3CwuDNHXIt1I0s9HWGebVLe8kpGhe2yO1hmRiDvlLtobczPg9fSPtl1ICb1Y8-UJ71eZgbt5661Qd8p0Vr_DCEnlNfO0XpZ67E06CZeuBrOvD7eWCZyXurDHrOsOfVufMNF0jMmi_JmabIyCA27VA0z0c-1zd04fKxwArQhPeX7eoCzp9oM6jdwN2mXiPhA6stDGRkbpP0W9VSWZ4GQ0JZuL6YPuZ2S_br1qUsg9WKkiihKEJ1aciE2scCnTqczQo4Bg7FK8B5sy-oT9X2wgwRmD6Xd8CUxFW2nW74ks-TG0p-yZoixwOyqVAThz2UbfwupIeELHvJn9E0nQ.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/374106",
+      "kind": "photo",
+      "timestamp": "2026-12-01T10:55:29+00:00",
+      "created_utc": "2026-12-01T11:32:46.849426+00:00"
+    },
+    "Barca_Studio_News/374105": {
+      "post_id": "Barca_Studio_News/374105",
+      "channel": "Barca_Studio_News",
+      "caption": "🚨 بالدي ورودري وكريستنسن يتدربوا مع المجموعة ✅. \n🇪🇦 بيرنال لا يتدرب ❌.",
+      "photos": [
+        "https://cdn1.telesco.pe/file/vLt3aQeyX2oqe-iOuu9HhEalAH12nMSrCi0jjiQF7eP0pbvzRPJYDb7tZ2VyNTfRVa0BOldo7T9zSa9JvcjTb0xFv79OH9IVOlMB_AJSrooLOUCuBWVEcW_Ch7QdpUdEBMixavCBm6ltTvD-zNESirY9A3WCTyRaj3zPDd4Cc9EPQ3VCuxSYOUZyQu8CPMw1qV8mg8DgrKo9F-CVWXkmGlsYga_km6iSDvnfsJ-wh6UD8kFfjIrtZm6CE6JgRKKVGfV8ysH_R2j7KghSSfULl-vDHETx4F0GfkU-GP1CMFUV3Fx1VCRBb6x4x4IWX8-2979ofVDrbXkQsrwqQZLd2w.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/374105",
+      "kind": "photo",
+      "timestamp": "2026-12-01T10:46:57+00:00",
+      "created_utc": "2026-12-01T11:32:47.278119+00:00"
     }
   },
   "posted": {
