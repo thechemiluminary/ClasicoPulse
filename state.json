@@ -5475,6 +5475,26 @@
     "Barca_Studio_News/374847": {
       "at_utc": "2026-12-04T16:16:06.371858+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/374871": {
+      "at_utc": "2026-12-04T23:19:48.432552+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/374870": {
+      "at_utc": "2026-12-04T23:19:48.790650+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/374868": {
+      "at_utc": "2026-12-04T23:19:49.123530+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/374867": {
+      "at_utc": "2026-12-04T23:19:49.466726+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/374866": {
+      "at_utc": "2026-12-04T23:19:49.783980+00:00",
+      "kind": "text"
     }
   },
   "pending": {
@@ -5597,6 +5617,56 @@
       "kind": "photo",
       "timestamp": "2026-12-04T15:50:02+00:00",
       "created_utc": "2026-12-04T16:16:06.371839+00:00"
+    },
+    "Barca_Studio_News/374871": {
+      "post_id": "Barca_Studio_News/374871",
+      "channel": "Barca_Studio_News",
+      "caption": "- ما وضع جيسي بيسيوو ⁉️ .\n🤵🏻🎙#ديـكـو - { المدير الرياضي }\n 💬 - يا إلهي، عمره 18 عاماً فقط، فلنهدأ قليلاً .\n- هل تعتقد أنه يمكن أن يساعد الفريق في غياب لامين ⁉️ .\n🤵🏻🎙#ديـكـو - { المدير الرياضي }\n 💬 - يجب أن يكون اللاعبون الشباب مستعدين دائماً\n 💬 - الشيء المميز في برشلونة هو أننا لا نفرق بين لاعب قادم من لا ماسيا وآخر تعاقدنا معه من الخارج\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374871",
+      "kind": "text",
+      "timestamp": "2026-12-04T23:06:38+00:00",
+      "created_utc": "2026-12-04T23:19:48.432529+00:00"
+    },
+    "Barca_Studio_News/374870": {
+      "post_id": "Barca_Studio_News/374870",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#ديـكـو - { المدير الرياضي }\n 💬 - أعتقد أن بالدي يريد البقاء في برشلونة، فهو ابن النادي، وسنرى ما سيحدث 🚨🚨🚨 .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374870",
+      "kind": "text",
+      "timestamp": "2026-12-04T23:05:26+00:00",
+      "created_utc": "2026-12-04T23:19:48.790632+00:00"
+    },
+    "Barca_Studio_News/374868": {
+      "post_id": "Barca_Studio_News/374868",
+      "channel": "Barca_Studio_News",
+      "caption": "- تنتظرك أيام حافلة بالعمل مع اقتراب سوق الانتقالات الشتوية، أليس كذلك ⁉️ .\n🤵🏻🎙#ديـكـو - { المدير الرياضي }\n 💬 - ولماذا؟ ألا أعمل في بقية الأيام؟ 😅😂\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374868",
+      "kind": "text",
+      "timestamp": "2026-12-04T22:59:53+00:00",
+      "created_utc": "2026-12-04T23:19:49.123512+00:00"
+    },
+    "Barca_Studio_News/374867": {
+      "post_id": "Barca_Studio_News/374867",
+      "channel": "Barca_Studio_News",
+      "caption": "📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n- بنسبة كبيرة اسبارت سيعود في أول مباراة بعام 2027 أمام اسبانيول ✅\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374867",
+      "kind": "text",
+      "timestamp": "2026-12-04T22:59:15+00:00",
+      "created_utc": "2026-12-04T23:19:49.466707+00:00"
+    },
+    "Barca_Studio_News/374866": {
+      "post_id": "Barca_Studio_News/374866",
+      "channel": "Barca_Studio_News",
+      "caption": "- هل كتب هانزي فليك قائمة أمنياته للتعاقدات الشتوية ⁉️ .\n🤵🏻🎙#ديـكـو - { المدير الرياضي }\n 💬 - نعم، قائمة أمنياتنا الوحيدة هي الفوز 😁 .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/374866",
+      "kind": "text",
+      "timestamp": "2026-12-04T22:58:25+00:00",
+      "created_utc": "2026-12-04T23:19:49.783962+00:00"
     }
   },
   "posted": {
