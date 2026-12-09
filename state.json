@@ -5703,69 +5703,33 @@
     "Barca_Studio_News/376031": {
       "at_utc": "2026-12-09T05:03:52.574052+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/376154": {
+      "at_utc": "2026-12-09T18:51:21.976817+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376153": {
+      "at_utc": "2026-12-09T18:51:22.361810+00:00",
+      "kind": "video"
+    },
+    "Barca_Studio_News/376152": {
+      "at_utc": "2026-12-09T18:51:22.744503+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376151": {
+      "at_utc": "2026-12-09T18:51:23.237992+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376150": {
+      "at_utc": "2026-12-09T18:51:23.670483+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376149": {
+      "at_utc": "2026-12-09T18:51:24.081441+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/375602": {
-      "post_id": "Barca_Studio_News/375602",
-      "channel": "Barca_Studio_News",
-      "caption": "🚨📑 #خـــبـــر » BBC 🏴󠁧󠁢󠁥󠁮󠁧󠁿\n◾️- هالاند يضع برشلونة وجهته المفضّلة في صيف 2027 🚨!! \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/lQJq3avR1iBz5DOsK5l0vgGv3iugmZNwYzmFI8bMyUbzP3thWLeEeoPdsCJmQiCh4Qj_mx4Ae8FFXeK7gn4E5-NDjFQj5sb5AyKW1g_5bVygWYme_YbLp4IR7l2UZw75fdE-ND67U4N6E3yf8a1TJEqb3NSAhl_ehWdlO1lcgHbFRSbSObv5AlmswTbXiQXF0ReyLEefxIk764liKlsztM2gK-GBEsY_1EjeVAA39DXRv7kVO9KtSezuX7rgaTeNe8muacyXpKu4BupYM1AzQcOC8AL2tqCHhmADc4gYNaNSz3O1eMAo2voybtTZBiRjvobL8ZOo6ucacq6RsCJcSg.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375602",
-      "kind": "photo",
-      "timestamp": "2026-12-08T08:21:01+00:00",
-      "created_utc": "2026-12-08T08:22:40.877730+00:00"
-    },
-    "Barca_Studio_News/375601": {
-      "post_id": "Barca_Studio_News/375601",
-      "channel": "Barca_Studio_News",
-      "caption": "من ذاكرة : \nبرشلونة يُسقط مانشستر سيتي بضربات سواريز",
-      "photos": [
-        "https://cdn4.telesco.pe/file/jsbT8kvBFdMxDwoWShwAlK3Bj_UOgCIkwIE4jp8IboFLfrHXV94-m3Yb7DXHu75uWJB43ALLxUBnXdlYV1XX-Fll364Mx4YJK6u5FdZPxSJLIYn8tuyAst_c11LzaldfWWCTMENZE72hJvr0FjmsX4EKhzxH4QbFdaIKFot7-WODIPcFKc8lS6Lfva8wjDQV2Y9msYyHBvpweTTjuXoRHGbZdqKPpIGOWGTn6qKTHN2nQjVmqeRqaSZHgPNeOcThPg4sOrXQthSVY6KLCjgDTXWXQakXChuZP7OpLrl0RsRqDFhPXrfaI1pdmKdo64va2nIJ5ryVJYi1gxvuNzd8Uw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375601",
-      "kind": "photo",
-      "timestamp": "2026-12-08T08:19:47+00:00",
-      "created_utc": "2026-12-08T08:22:41.301326+00:00"
-    },
-    "Barca_Studio_News/375600": {
-      "post_id": "Barca_Studio_News/375600",
-      "channel": "Barca_Studio_News",
-      "caption": "أبرز الهدافين في مواجهات الفريقين\nاللاعب الفريق عدد الأهداف\nليونيل ميسي برشلونة 6\n جوندوجان مانشستر سيتي 2\nداني ألفيس برشلونة 2\nلويس سواريز برشلونة 2\nكيفين دي بروين مانشستر سيتي 1\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/a8LUybVB1ceKABBrA2dsbz0rH4Vprz21S_0fv919QGIMr-ZyIFAlh1murq595wbNSB42VnDCUXN8ZMl3qK4DJ3MNBWOPd377abV9zQwG5pww2MJhYweF9pYTimI-OLJFAUmvjU71v8sT86cCY2I9KVmuJPBd9u00UKoUFCApk_t-zPwhPhmwQKvzAvd-SI5iZMSWgXFNXutmWcU8HPg2Vuw7ecBjEh-Ab0Qib_GI6mWmKx4hAmILuXmrQtZqKhve_KAlLrSIt2jNwppDifrQLRilT2r_9AczH2QyLy0JlXL3KlSAfI7Mnp9SPDCTQ405ZD4xjTvHdUFBbXcf4LD3uQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375600",
-      "kind": "photo",
-      "timestamp": "2026-12-08T08:17:20+00:00",
-      "created_utc": "2026-12-08T08:22:41.707640+00:00"
-    },
-    "Barca_Studio_News/375599": {
-      "post_id": "Barca_Studio_News/375599",
-      "channel": "Barca_Studio_News",
-      "caption": "◾ - أنتوني غوردون يقدم أداء رائع، ما الذي يعجبك فيه\n🇩🇪🎙#هـانـسـي_فـلـيـك | #FCB 🔴🔵\n💬 - إنه يملك الثقة. كما ترون، تحسن كثيراً وتأقلم كثيراً أيضاً مع الليغا، أعتقد أن الأمر مختلف قليلاً مقارنة بالبريمرليغ. \n💬 - ما سمعته منه أنه لم يكن يتدرب أبداً في اليوم التالي للمباراة، لذلك غيرنا هذا الأمر قليلاً. غيرناه قليلاً لكي يتأقلم مع هذا أيضاً بشكل جيد. \n💬 - في المباراة الأخيرة قام بعمل رائع وعظيم. سجل هدف، وأنا سعيد جداً بذلك لأن هذا يعني أن لديه ثقة أكبر، بالكرة يعطينا الكثير لأنه آمن جداً في التعامل مع الكرة، وهذا أمر يعجبني.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/PwfjbuIRvr4UVYwq9bKRoDl0u670wQlIHu2W_XKXej6O3hU0A1YZ_ovlEfWdDcQuOg4nn-_SEa27yechmNCLO8U_XlEOU2mvBxSxGN-DLlwoR8YSgYg05eNusO5HtdICKTotOLv3k6HWkPDvqACsro2FJ3YBPCfdad-rF274iSae0FGI3WFEx0zX2njRqBJ1G3ihy4cDcBxAPgzXYkmk-ZcIDDFTZzuTOa472SOPBCWgIAn7zlYSPGyWXE3ZoMAeWsCg36VAYXvDhxdibz5s_cuEsO2ReTl_8jO64iAblAQHwm64HA95iSXmEfICij8nT66yepW0WSbNsRFfMvlExQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375599",
-      "kind": "photo",
-      "timestamp": "2026-12-08T08:15:44+00:00",
-      "created_utc": "2026-12-08T08:22:42.183405+00:00"
-    },
-    "Barca_Studio_News/375598": {
-      "post_id": "Barca_Studio_News/375598",
-      "channel": "Barca_Studio_News",
-      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 - مصادر ايطالية تقول ان روما سيذهب فعلاً في الانتقالات الشتوية للتعاقد مع بالدي\n💬 - صيغة روما ستكون بإستعارة بالدي حتى الصيف مع خيار شراء إلزامي مقابل أكثر بقليل من 25 مليون يورو\n💬 - مع ان ديكو ومدراء برشلونة يقدرون قيمة بالدي بحوالي 40 مليون يورو، لذا المفاوضات لن تكون سهلة\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/eXNLo_-SDLC2I5ZbvM8FGpn1XtUcdbXZ65Jne_MzKjcD5-kezer8FTPDejn7GktTC94Dy9gg4NSZEorwCURv0b6rrJjFfYjSLHf5Udr2xo_HKuwGvZALhDhXiFgOA-YhKioQqn1v2RCgQ0hu9_jXGMIWGOWuDaLUNMCBw1lWe_rcNa9cSny-ZmTlbb64hnOE6SA18mP5pTUcO8P4aeGPpkbaYgJbFFuTIA8KwOKdtLZpkCMj3gGgPC1KI0ZX4NcLTql1a4WP9XA2NOi0WP7igjJai8EoxYb2AMHT9C2bU9pPTju1mJnjXVhGqqeQlHhCxug-Tds_CCchWwFRRLfjjA.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375598",
-      "kind": "photo",
-      "timestamp": "2026-12-08T08:13:51+00:00",
-      "created_utc": "2026-12-08T08:22:42.619094+00:00"
-    },
     "Barca_Studio_News/375817": {
       "post_id": "Barca_Studio_News/375817",
       "channel": "Barca_Studio_News",
@@ -5880,6 +5844,66 @@
       "kind": "photo",
       "timestamp": "2026-12-08T23:45:13+00:00",
       "created_utc": "2026-12-09T05:03:52.574034+00:00"
+    },
+    "Barca_Studio_News/376154": {
+      "post_id": "Barca_Studio_News/376154",
+      "channel": "Barca_Studio_News",
+      "caption": "- ملصق جداري لـ داني اولمو في شوارع برشلونة 🎨.",
+      "photos": [
+        "https://cdn4.telesco.pe/file/sLP2Stxw8fM6_bStNzijbfyGkyn4Skv3CSsjoyuEUigT1ilylwdtNhFyF4KKat0-w-U1kQpeGPDGABq75oS0G0pdaM9UnwMtT282llsIChHPJWr-IqTqGhsZEtSBJGBlJoNGthbFNSAgQsqqhmTj_RnjmC0quknU9XpD-fV3cmeZfdClw3SsikY10YgG9D9FIjJx2JlL7xUAdB2wzrX0-G8CNFmmjeXylnu5fb4j0sAq0MpZZ_3Yd71gsu-H0Magt4zuEsrZlFYH0AhtAZLDjrXY7Mnds5YOvXMx5Rc-tG6LytE2-Ogd-7PSbztrwC1eGWjFhysu0dg89WyuEepzrw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376154",
+      "kind": "photo",
+      "timestamp": "2026-12-09T18:25:57+00:00",
+      "created_utc": "2026-12-09T18:51:21.976795+00:00"
+    },
+    "Barca_Studio_News/376152": {
+      "post_id": "Barca_Studio_News/376152",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#لـويـس_روخـو » 𝖬𝖠𝖱𝖢𝖠 ⚪🟠\n👤أديمي.. رصاصة طليقه. \n💬 - نجح الألماني في كسب قلوب جماهير كامب نو بفضل سرعته وقدرته على تجاوز المنافسين.\n💬 - رغم أنه لن ينتزع مركز لامين يامال، فإنه أثبت أنه بديل ممتاز يمتلك خصائص مختلفة وقادرة على إرباك دفاعات المنافسين.\n💬 - كان التعاقد معه مقابل 22 مليون يورو بالإضافة إلى 7 ملايين كمتغيرات رهانًا شخصيًا من هانسي فليك، الذي استدعاه في قائمته الأولى مع المنتخب الألماني ومنحه فرصة الظهور الدولي الأول عام 2021.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ZWoXkASBYUd45mK2Dbyl7gi4FjXx3WjaK1I93Y5HtB-PJFo6U4UwjJed8WRv-UIItxMKmo9KAbRwZX4hyz33cWDIKTcPoH0COL4Hqy-powLeUM9DfI7HEBM6lloPqV-z1xKXgCFGN0gboUxDQksTKzBk4yIt2K7TtVxlNjMnWPqcq4QKiWiD-APDoT-WdlRbz9krsXsYB60ZlaOuD-xfK79fCoWJwTKNcexdxje-Cf0mtfjrGVensjGa954jBo-F8tT8IU3IyqBGkVdjhNB4rkEsM0rMZ1hk4nsgV6MQxp7LDji9KTSQORGgPNn_j9X67cqLnzS1VHk2CFV-1px8Hg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376152",
+      "kind": "photo",
+      "timestamp": "2026-12-09T17:47:50+00:00",
+      "created_utc": "2026-12-09T18:51:22.744486+00:00"
+    },
+    "Barca_Studio_News/376151": {
+      "post_id": "Barca_Studio_News/376151",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#رامـون_فـويـنـتـيـس » 𝖬𝖣 🔴🔵\n◾️- تم تصنيف ديربي إسبانيول و برشلونة مُباراة عالية الخطورة - ستُقام المواجهة يوم 2 يناير المقبل على ملعب إسبانيول 🏟️\n⚠️ التدابير الأمنية الإضافية، تشمل :\n▪️ تشديد الرقابة على نظام بيع التذاكر.\n▪️ الفصل بين جماهير الفريقين داخل الملعب.\n▪️ تعزيز إجراءات مراقبة الدخول إلى الملعب.\n▪️ زيادة الانتشار الوقائي لقوات الأمن.\n▪️ تكثيف مراقبة مجموعات المشجعين.\n▪️ التنسيق بين جميع الجهات المسؤولة عن تنظيم المباراة لضمان سلامة الحاضرين.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Lzv1fhgDWt2snVp4WkWG9nAXo_uu5Y1IJbvKou_9--_7eX3Js3Lgxi_JWhcYqbay63s7BXv5PyXbeERF23rB5VsY8zT6hn1Xt9wWbsLq84adIHLs8J9KDU2icSm0573Ou1og2s7k7mYSNl7IJUmpmQruXzYOG9j1DWs4MWtJYNUpsqEHF5-8NPVRgInO-vwKjzy132YewEln-9sLSi6u-BUOaPZTEDLQxic3oeyv-E_D1yjk8qwC1WXk37qN-RAmRez6tq2RD_jh0iNb8UjPfhbsrfEpzHAI9W5sXGY4LxIW8x4TsfQXuseV-vovycVYZtUYZDkx8NgJS7Q7CNJjsw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376151",
+      "kind": "photo",
+      "timestamp": "2026-12-09T17:44:39+00:00",
+      "created_utc": "2026-12-09T18:51:23.237972+00:00"
+    },
+    "Barca_Studio_News/376150": {
+      "post_id": "Barca_Studio_News/376150",
+      "channel": "Barca_Studio_News",
+      "caption": "🇵🇹🎙#لـويـس_فـيغـو [لاعب ريال مدريد سابقا]: \n💬 - أتحدث عن لاعبين شابين، لكنهما لم يعودا مجرد موهبتين واعدتين، لأن مستواهما الحالي يؤكد الموهبة التي يمتلكانها وما يقدمانه خلال الفترة الأخيرة.\n💬 - المهم هو الحفاظ على عقلية الرغبة في التحسن دائماً، من أجل تحقيق المزيد والنمو والنضج.\n💬 - لامين يامال هو الحالة الأكثر إثارة للدهشة في السنوات الأخيرة، ليس من الطبيعي أن يقود لاعب منتخب بلاده للفوز ببطولة أمم أوروبا بعمر 16 أو 17 عاماً فقط، وأن يكون قد رسّخ مكانته بالفعل في ناديه ومنتخب بلاده، إنه أمر خارج عن المألوف.\n💬 - لامين هو المثال الأبرز على الموهبة والنضج المبكر في السنوات الأخيرة، خصوصاً فيما يتعلق بتحمل دور مهم في فريقين كبيرين مثل برشلونة والمنتخب الإسباني.\n💬 - يان ديوماندي يمتلك جميع المقومات ليعيش سنوات رائعة في ريال مدريد، اللعب هناك ليس سهلاً وتحتاج إلى فترة للتأقلم، أراه سعيداً ومرتاحاً، ويمكنه التطور والتحسن لأنه لا يزال شاباً.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/YtcMpy0fvxsMSUUTyNFifIPS9libsGTWxFyX0FnO-n8cM5GHbiwP6ZSrWex_kcsW7ihnJobPgTT_YK73M3K9Wrtly-0odOwXcMHZtilkJqvDFc4WOlrR-q6sjEPpwoZGSsACzPQ8_cVZ-cgWCtItsLHrOxJ43Ckf535oc-LCi1k8B5m_tc7ZgJuOtB380rcKiv4WUWWdT4SYFjat2vNQbQQv0WxIs5JZJqT9Vd4dRvpd9mysos_G0RPmga5iOlTiCNF71LWybV1DNqBRJKVsa7knJzFqsc79avLTNXxEVqO7tMkrbD2vLT8vKHgRoR2TKyMeMuTO2DJezrB-N_MedA.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376150",
+      "kind": "photo",
+      "timestamp": "2026-12-09T17:37:15+00:00",
+      "created_utc": "2026-12-09T18:51:23.670463+00:00"
+    },
+    "Barca_Studio_News/376149": {
+      "post_id": "Barca_Studio_News/376149",
+      "channel": "Barca_Studio_News",
+      "caption": "📄 #صــحــيــفـــة » 𝖳𝖴𝖳𝖳𝖮𝖲𝖯𝖮𝖱𝖳 🟢🔵\n▪️- بالدي عُرض على يوفنتوس الذي أبدى اهتمامًا به، وسيدرس إمكانية إتمام الصفقة.\n💬 - يوفنتوس يُفضل إعارة لمدة ستة أشهر فقط، دون التخطيط فعليًا لما بعد نهاية الموسم.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/KN8EORDvWL8DtGvNDXV1vDQEIUXXWGK-o9J847zyaAFnSqo3c-wJQT-zkaspqFSkUoECYQTf4hM4lDSpeVPAsMDMBKeklU74neqSkof_8D7PlHnLTN7Jc05b8yNmSN-o_RyEYtvNqt8Llx7mc2SaCUuQJGfwBUhwX5dOAXcOmqKhIrP0BrcFjYZbEvQCQ-7i_mdzaN4iqRwkxXc1fQF_6Bi6BRwE9IdKY2CVAlUs3wYiRlt58KTKVKsFI9E4jU9t29D21tp2nrTNerF_0uFnsFd5b75HXyTI1eeFJkwb60fdpKOXHSYQIm8vytcqqJjo_UfyhNrppfOHzuLG30FyUQ.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376149",
+      "kind": "photo",
+      "timestamp": "2026-12-09T17:30:52+00:00",
+      "created_utc": "2026-12-09T18:51:24.081423+00:00"
     }
   },
   "posted": {
@@ -6088,6 +6112,9 @@
     },
     "Barca_Studio_News/376035": {
       "at_utc": "2026-12-09T05:03:52.249511+00:00"
+    },
+    "Barca_Studio_News/376153": {
+      "at_utc": "2026-12-09T18:51:22.361826+00:00"
     }
   },
   "ads": {
