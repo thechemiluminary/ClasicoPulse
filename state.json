@@ -5679,65 +5679,33 @@
     "Barca_Studio_News/375813": {
       "at_utc": "2026-12-08T20:39:51.906688+00:00",
       "kind": "text"
+    },
+    "Barca_Studio_News/376039": {
+      "at_utc": "2026-12-09T05:03:50.970857+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376038": {
+      "at_utc": "2026-12-09T05:03:51.292289+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376037": {
+      "at_utc": "2026-12-09T05:03:51.609480+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376036": {
+      "at_utc": "2026-12-09T05:03:51.936906+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/376035": {
+      "at_utc": "2026-12-09T05:03:52.249491+00:00",
+      "kind": "video"
+    },
+    "Barca_Studio_News/376031": {
+      "at_utc": "2026-12-09T05:03:52.574052+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/375574": {
-      "post_id": "Barca_Studio_News/375574",
-      "channel": "Barca_Studio_News",
-      "caption": ".⏳🔥",
-      "photos": [
-        "https://cdn4.telesco.pe/file/gGgjupFjqE6ll7T6iswM3JYXaDKNMYIQwJ6UsGfmrMpe6pbUN8fhWbyErlVp7-DARGc5IZMo67EaJiwdJF4id5KyGwTHN_d_ci0ibQ0rI_7MW8jX1jyweRUgrxr8INuQYVaM28PKjKQimN2UDsAw3P5LER_cEj7En5y9Cj38YhrntJGMEQ92qsvaTJnAZs4m-AYsUnStNTFORUHYznuWtGW3aJ-bfNnAJTrTD9_ROSXiTxhnA7Gmp7sZtluraUFWuxcRvvr_Tv1V-vWUrDgflYvV9CE-kVXa83k7JLaVQT-z3O2eCiVZZzGHsChOEVSf3xsvoeA0ad2qjkiCFVv77w.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375574",
-      "kind": "photo",
-      "timestamp": "2026-12-07T21:06:48+00:00",
-      "created_utc": "2026-12-07T23:22:46.053516+00:00"
-    },
-    "Barca_Studio_News/375572": {
-      "post_id": "Barca_Studio_News/375572",
-      "channel": "Barca_Studio_News",
-      "caption": "- يـعـود مـعـشـوقـكـم بـلـيـالـيه الـمـمـتـعـة ❤️‍🩹.",
-      "photos": [
-        "https://cdn4.telesco.pe/file/az_7SjUdFKaQIt1ohtB9QQg7lCsELXj_NnIidu_SEmnEeoQfyvpuyLf-cFnVA_K9-EekxTtKejZxwsOdWiLgtyOhjb-e7NsEyu-XVuieuv5fzF-CqPNzdoCjl4cMVpQd57qT6ha3v2n9h8VUsmNHrJbn5PANrUPrNXafYAMHfrtHy5nLhPBTGCIL70OvJnJAm0e4rB15xacquegwJlcJLm_jdIV_NY-2daJZ6ml-c8PRt35ROFahr6rT-5WRGitTRUk5peZ27wvZhuEzZGm8eU1afOii9afSP0I93ZjelnCkW3DXxCuoHJvDMQstWyHXupeU8LgRFqA3OxKLNQBJbg.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375572",
-      "kind": "photo",
-      "timestamp": "2026-12-07T21:04:40+00:00",
-      "created_utc": "2026-12-07T23:22:46.366856+00:00"
-    },
-    "Barca_Studio_News/375571": {
-      "post_id": "Barca_Studio_News/375571",
-      "channel": "Barca_Studio_News",
-      "caption": "🚨🚨 الـيـوم يـلـعـب بـرشـلـونة 🚨🚨",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/375571",
-      "kind": "text",
-      "timestamp": "2026-12-07T21:01:17+00:00",
-      "created_utc": "2026-12-07T23:22:46.681797+00:00"
-    },
-    "Barca_Studio_News/375570": {
-      "post_id": "Barca_Studio_News/375570",
-      "channel": "Barca_Studio_News",
-      "caption": "🚨📑 #خـــبـــر » فـيـكـتـور نـافـارو { صحفي } \n💬 - جوردي بيسكير نال إعجاب فليك وطاقمه الفني كثيراً هذا الصيف 😍. \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/Fy4orcTVuOENMLoxyXWl6JM9Zm5PHVZNnHY9A-2P9sVrt9XzYigwTpCl0USbaaoRh3Oa5KUi78JDTyEcR5dTdUrkgqE16Tpc9c8evHN5KWm_8GUveo95hKo_Xfz-hKXYt4nYaQH6nfAeZTA2EPhbr9o6SWOIEwUTo_vMlQdXpUoAfnyu2tsN9aB9jtgcbv1iSJ7SUZTQDdJgvVDWVrIbJnfZ5iO5wD_5BSTW0ANa0Nxsn9NkjipVQjVXmWCMagxc99vyQEm69qrBjNU5SSL2y6Ulfx--lCRY3hxDJSJTEfxQZ6CU7kcHbF4qr0wYxsV4wJpmUzp9mFzAN8NZ1wMwTg.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/375570",
-      "kind": "photo",
-      "timestamp": "2026-12-07T20:57:36+00:00",
-      "created_utc": "2026-12-07T23:22:47.021328+00:00"
-    },
-    "Barca_Studio_News/375569": {
-      "post_id": "Barca_Studio_News/375569",
-      "channel": "Barca_Studio_News",
-      "caption": "🤵🏻🎙#فـيـرنـانـدو_بـولـو » 𝖬𝖣 🔴🔵\n💬 - بيرنال و كانسيلو ضمن قائمة غدا 👥🚨\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/375569",
-      "kind": "text",
-      "timestamp": "2026-12-07T20:54:32+00:00",
-      "created_utc": "2026-12-07T23:22:47.322832+00:00"
-    },
     "Barca_Studio_News/375602": {
       "post_id": "Barca_Studio_News/375602",
       "channel": "Barca_Studio_News",
@@ -5849,6 +5817,69 @@
       "kind": "text",
       "timestamp": "2026-12-08T20:35:11+00:00",
       "created_utc": "2026-12-08T20:39:51.906667+00:00"
+    },
+    "Barca_Studio_News/376039": {
+      "post_id": "Barca_Studio_News/376039",
+      "channel": "Barca_Studio_News",
+      "caption": "- يلعب كُرة القدم لمن يفهمُونها 🧠",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Kuq3Hr9tpCMOxec_TU4g2_iT3yE2gYEEdro8Czv2vT49ERO0WY8j0RbsOLEOCs7zy7zLNXuR7FDwJkbzgeTPMAmcoE4NZryLuB5Vn1qHslfDIc4XcNj2ijOC3Wch0x8BGcrp9L6uoQbkNFwdTrMEqt3BPq74KtliTbpFduaA0FqEd9kVjyrxWYd_Y6QgPEnmrGc_izo4kU3aGJ4TbpwKy0PyJTbGKViCK6bD8gVtSZ_N-CD7yy5BgHMxwyT-GWBtVYpyGLr13fUIiid904uZC3J1DcIveH-pPcix8dUY-sf2FrTp8g2vsIanPPx28N29AM3IKXzwj53P1lIj9UmHIw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376039",
+      "kind": "photo",
+      "timestamp": "2026-12-09T00:06:59+00:00",
+      "created_utc": "2026-12-09T05:03:50.970834+00:00"
+    },
+    "Barca_Studio_News/376038": {
+      "post_id": "Barca_Studio_News/376038",
+      "channel": "Barca_Studio_News",
+      "caption": "💠 - إلى هنا وتنتهي تغطيتنا لهذا اليوم ، الف مُبارك الفووووز كوليز 🔝🙌 . \n- دمتم في حفظ الله ورعايتهُ ، تصبحون على ألف خير ❤️💙 . \n• 📺 #قــنــاة_الـمـيـديـا : ⬇️\n📓 [ https://t.me/BarcaMedia10 ]",
+      "photos": [
+        "https://cdn4.telesco.pe/file/abbklQ_ACIwGhnWSxR6S8K5sPLCd4qq23LrSNyfr9TrTyOBIF05TmLGusurB8d3dldqxxkt0xdElMh953AL4dcA3pltptsr6lb-0H3XDcQ48V4zbG67mbUEwc7QRRJ4kOj8mRWBg8WPb97XR6y3GW_iwzlfVgz5FhUSiEhQzpcsaJurWwXfJ0ARlU1g1-ODeeI8GoyzQFETjw82N8axOarE_jKo2wABQkTVLJsMt3EQrCf9dlfufYZ_RSoSiMZ4KRxNOWCTh22dwlo5YF2_eaOkqogZ6xnihKH_qNrLlOJbqs0SXZZGsS2EDwy926_eer3J7XHbcANbk_uyfiqg2xw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376038",
+      "kind": "photo",
+      "timestamp": "2026-12-09T00:03:32+00:00",
+      "created_utc": "2026-12-09T05:03:51.292271+00:00"
+    },
+    "Barca_Studio_News/376037": {
+      "post_id": "Barca_Studio_News/376037",
+      "channel": "Barca_Studio_News",
+      "caption": "• 👤📲#إيـريـك_غـارسـيـا عـبـرَ↫[ IG ] :\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/F47w06_E0_zsiXaDZCZOOLkNiE-PYreg40N8qL6zDorRZHbfZcYi5GE9EppinTdirHzFHtwqASlsXgV9-FSfVgWPhYMVf90uRrJfTtKzwlcYxooLjfW0KrAM11hjanwyjgnB_PGM6xuZqNEt9R3In0M26MSJXeaoLx-5lRXVQ1k7bkAof1jrSLwskon5-m8yJiTrBJifJax6DuVaes6JfMDAUJbp8daVkjKO2NcXR0bRADxojy0QoK0XK4zc083Czyrl3KdkDmeg7AARQQFryDdPGCE-P5z3sLBeKv5mtKdCeu54Z2wzmb6_X7Tfl_PLd6kzCShhvYQIgCQdO9wuYw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376037",
+      "kind": "photo",
+      "timestamp": "2026-12-08T23:58:27+00:00",
+      "created_utc": "2026-12-09T05:03:51.609463+00:00"
+    },
+    "Barca_Studio_News/376036": {
+      "post_id": "Barca_Studio_News/376036",
+      "channel": "Barca_Studio_News",
+      "caption": "🫡❤️ .",
+      "photos": [
+        "https://cdn4.telesco.pe/file/dA3AyMu5oCD01lr3n3uOq969jgd8gbekEs9EwhkMqNeszHjcBStG5GcTESOOtrtAqz_meVn3b8mdxUUpmM2_o5YKDGwIdwTwbXMykwHbnAaBTedarurzXaikK-iq2ONDhXJuTEqwAgf6KpupYX-by-WhqGX4NO5F5-aw8GJvZBzdWq9CnHBwv_8kBUWgYIY3sMtJteXPyzQvySx0JjQr9-z9wFJ-seoCV-UcTQjIIgyvhv4mqDIa2QYcUV4dENU8dbntxDnIBLt7m082DSBckl51iwy3CaQ6tdzA7WyZgMk65L1JB3juOivHEhl-DY5yU3eDV0YUN2oQsOOAKzX1Nw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376036",
+      "kind": "photo",
+      "timestamp": "2026-12-08T23:56:08+00:00",
+      "created_utc": "2026-12-09T05:03:51.936888+00:00"
+    },
+    "Barca_Studio_News/376031": {
+      "post_id": "Barca_Studio_News/376031",
+      "channel": "Barca_Studio_News",
+      "caption": "• 👤📲#أنـتـونـي_غـوردون عـبـرَ ↫[ IG ] :\n💬 - أنتصار كبير على أرضنا ، يحيا برشلونة 💙❤️. \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/JCqF9fkETNw-6zx6u8wKAWAEOkdBi5l-ZvA6kxffsbfpW_MurTFGeBTzhKC6dPbyHjIjFKl29QAlc00sDOEzs27HUMI4-cvHqBEGhWjV7VnUaRB5RVpHqxLXGBMrmJ1bVJ942g5jbb1HYig2rbhEZejZ_iI_oQvYUfZJsAnxH_pNENgcXWCet9SMbXQXiK7nP2IuioKu9i5jJYWEvQXd5ssTSWsFlNfW3goMBR-WGLl_0MBSOEu1paV2OTAMg3TyQFml4TnJjkjx8i_HWJiImn_yy9q24Cs4KRrtPWOLeuFk04dqILf0fnCLp682AwHODdOJOCugy9gPe9kTciuFjw.jpg",
+        "https://cdn4.telesco.pe/file/swRntzsBUwn9CHYyPX8dGrlSu4mpRrwpcgtTiK31CGS0YVFCRMJ7GhKRi70jZZGMLSa2jVzyz8XbSu0Wdj6aSz0DdCkT4tLSnSaaNgAm-8NuNhO1qDUYOCG3m-hvcbUqVUn7CGCfbvfTOq6DFzTPBaZVIf8S3nGiQ5BCRmQNVLQASBc67v02YkN7L7jotg8teSr7Rpidl7tkHVmkacsFMBzLXeeHLhYs7kYzkSYsxSnBpKKpRxZhnxy5HwdJyE6VpvOobNmKt8YQODW1Epb-A3YyKtZLjGSEKGLg6wZ8JVGp7KmrUbFTytn6B9aAhnZ3TergtILWuMlysJaJ4USBXg.jpg",
+        "https://cdn4.telesco.pe/file/BSINHakcXN_LxlHBIqfQUL1LCIdw_b5i8F7A_clQbvXrwL8Axj7KqKYclZ5cX98sNO71Ue4H8i7T1DY80mA6YICR7yXLcbODF_jG1OnSqem-LypdMVb92EJ22pRP9bYwIy0MBYH56_LJg5wlz-G7joEaz2CXAtTCyV7mI6ZqZiuSRYJT6CqR3g-3HdZeyH4IYIjo4YcO8MKhQtnsDlirvZ6-Fl2gHv_24CwumYIU6kbomM1qeVSkSlZkhE3om1tZ8Cmb0F99tGsDFO3_46qbauHlq8pOjlcrwpJ3waAF8pigni59pQFNpTP7oShhTVEWXK1J90eWD6Mcvdk88AdB9A.jpg",
+        "https://cdn4.telesco.pe/file/ktnGlyE6YiMV1IdZ3B2sj_4-ailJQskfBEFmHmRISh1zJtc-DXQI9S4Rou1Zga9M62K1_ipaC8KwHNBmjl6APj9wU0TeheIqYr7-E-eOUJKf9C9KmXDQwESReEiMzKNkyK6O8p1ZBLei0w-v5InjGyQJq591ZxqfO6qKqff70jg6NbyuLUJtORjvq8NXh1AD-sczdkiL0WLvMovIn-kHaBEPk1tlOt2pYPcWd0DPA-hXw1BjjE4VatOUj9-YKAtFoeq7jMbkHA2-liCMYR3Taezrm42rPEbUOS6Ud3RrHCXw6ekz-iSTdvuCaNEUf_Vmf8ltvREeMd72XGoSr6jXKg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/376031",
+      "kind": "photo",
+      "timestamp": "2026-12-08T23:45:13+00:00",
+      "created_utc": "2026-12-09T05:03:52.574034+00:00"
     }
   },
   "posted": {
@@ -6054,6 +6085,9 @@
     },
     "Barca_Studio_News/374951": {
       "at_utc": "2026-12-05T13:40:19.396952+00:00"
+    },
+    "Barca_Studio_News/376035": {
+      "at_utc": "2026-12-09T05:03:52.249511+00:00"
     }
   },
   "ads": {
