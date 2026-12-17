@@ -5991,67 +5991,29 @@
     "Barca_Studio_News/377337": {
       "at_utc": "2026-12-17T06:10:48.257720+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/377390": {
+      "at_utc": "2026-12-17T18:19:37.006099+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/377389": {
+      "at_utc": "2026-12-17T18:19:37.708208+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377388": {
+      "at_utc": "2026-12-17T18:19:38.103480+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377385": {
+      "at_utc": "2026-12-17T18:19:38.576371+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/377384": {
+      "at_utc": "2026-12-17T18:19:38.958964+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/377321": {
-      "post_id": "Barca_Studio_News/377321",
-      "channel": "Barca_Studio_News",
-      "caption": "•📮📄 #صــحــيــفـــة ↫ 𝖠𝖲 🔴⚪\n🇧🇷 - غابرييل خيسوس .. هدف كل 63 دقيقة ⏰⚽️ . \n📊 - أرقام غابرييل خيسوس حتى الآن لا تقبل الجدل ؛ إذ سجل تسعة أهداف خلال 564 دقيقة فقط .\n✔️ - بمعدل هدف واحد كل 63 دقيقة مشاركة ، وتحديدًا كل 62.7 دقيقة. إنها أرقام مذهلة .\n🇪🇸 – الدوري الإسباني (5 أهداف) . \n⚽️ – دوري الأبطال (هدفان) . \n⚽️ – كأس ملك إسبانيا (هدفان) . \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/C5DJv_nDP1xmMUVFjrZNuhyXKcCXHuQVUfihdqpu0VKevsISVRy89tNMjxixCIabc1STXZ7jpFW4SgFperGJpPvFHuXazLuhRZm2kvtXqQVcuXNxOYhxiZdonki3I8TdiQmK5jomHmH8XkCr0cdslX1wd6yvpx7BXFbjLxU5cucsFbj45HtQ3OAesCFYWiLBolOZbBWT0429rpNC36XUpOxxwpUB7uD6RD4imtzN2xHmCRq226M9H_exsxbTdZPSqDAdjvZ4l7p9dO9gqeBvjcBNmt80EoTlt0KOWI0zoLrO392w_E8V-KH3ZBHbTyHhuxrRmQH5UUmFyi1XSPJhHQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/377321",
-      "kind": "photo",
-      "timestamp": "2026-12-16T18:03:07+00:00",
-      "created_utc": "2026-12-16T18:16:22.118534+00:00"
-    },
-    "Barca_Studio_News/377319": {
-      "post_id": "Barca_Studio_News/377319",
-      "channel": "Barca_Studio_News",
-      "caption": "🤵🏻🎙#كـارلـوس_مـونـفـورت » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n 💬 - مفاوضات تجديد عقده تسير بوتيرة جيدة ، ويرغب الطرفان في إتمام الاتفاق يوم 15 مارس القادم ، وهو اليوم الذي سيبلغ عامه الـ18 ✅ .\n💬 - اجتمع ديكو بالفعل مرتين مع ممثلي غورين لمناقشة تجديد عقده ، وبدأت المحادثات قبل أسابيع 🚨📝 .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/377319",
-      "kind": "text",
-      "timestamp": "2026-12-16T17:50:20+00:00",
-      "created_utc": "2026-12-16T18:16:23.302171+00:00"
-    },
-    "Barca_Studio_News/377317": {
-      "post_id": "Barca_Studio_News/377317",
-      "channel": "Barca_Studio_News",
-      "caption": "🤵🏻🎙#كـارلـوس_مـونـفـورت » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n 💬 - برشلونة يعمل على تجديد عقد أوريان غورين 🚨🚨 . \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/sD9LRI6p9dBtxnRGhf1A7xyB2GfaOsyWVAYYzoeL3UjHu7eS2c0RlkrmSsk2pBQYFx-s2FCkiKxLZgh3Qah4VoyWOa5FgAnUq9QQk2hdsj5OafAvMTq6MSH8dm9qcwyb-uASflhSrJDp6o-RWEzRGG6nF2jCzi7P508W179h3fH0S32E2fvcD4cIRV89TXwRnp8YYU_gHRuAd_6VLDTxkAS3JGnAOWcVekY7LtnACsDyUxwGYJxU8Pp2xDKT4PLM58gX4RvA5Dl8u4I996f23N4ostNXJzEliIeHXesJbqMzCPk0Lc8yS1kPcnYMLui-1kZUCSW09DJYAbi4qJoAgw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/377317",
-      "kind": "photo",
-      "timestamp": "2026-12-16T17:43:54+00:00",
-      "created_utc": "2026-12-16T18:16:23.832894+00:00"
-    },
-    "Barca_Studio_News/377316": {
-      "post_id": "Barca_Studio_News/377316",
-      "channel": "Barca_Studio_News",
-      "caption": "🔴 - ماذا يطلب باو كوبارسي من عام 2027 ⁉️\n🇪🇸🎙#بـاو_كـوبـارسـي | #FCB 🔴🔵\n💬 - الصحة ، وألّا تعيقني الإصابات ، فهذا أهم شيء بالنسبة لي ❤️‍🩹 . \n🇪🇸🎙#بـاو_كـوبـارسـي | #FCB 🔴🔵\n💬 - وبعد ذلك ، دوري أبطال أوروبا مع برشلونة وجميع الألقاب الممكنة 🏆 . \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/vdSTfOwZsqoJTt2s2s1AyoLkl1Hf2xQ8NFqfy_6zQmAOsCcTn2LQLFKUi4o_0CLfVB9S7K9b6SU6HDyqfu8iaqqGirpff-KEBvRcegoPQZLEjPQ7U5VnS4pBFLKYisN2ktxR0D0U03T9IWEk3Igs_7HDNX5pk2imii6dIcykGiMSkykb5wB6U0qXkFkyamerpxfBW59jcWkzQ3SjbDLgO0OxpZ6AfqdCKJE_ZToTLGoHFWg2_njWVpEY42kcOfkZJSp4E7cXN7MsnM-UEuIViVUJVAEfgvl_ueYR1gAwmpMQKxS__SNpSqD8M9in7VF3ayoXXH5hvto9UEsj-Iwmig.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/377316",
-      "kind": "photo",
-      "timestamp": "2026-12-16T17:42:15+00:00",
-      "created_utc": "2026-12-16T18:16:24.393529+00:00"
-    },
-    "Barca_Studio_News/377315": {
-      "post_id": "Barca_Studio_News/377315",
-      "channel": "Barca_Studio_News",
-      "caption": "🚨 - لاعبنا السابق البومبر ليفاندوفيسكي مستعد للعودة الى ناديه السابق بايرن ميونخ للمساعدة في ظل اصابات الفريق ✅ .",
-      "photos": [
-        "https://cdn4.telesco.pe/file/MldEbWp_AkILy48Vfo-ikhRRnyncT8wht8_OAS47JTqd3C1ngvvV_ed8rn_RWMUz5rG5PFHa6EwbrIAk1TYKG3o6v6HM1_yjGTIkE4BSTB2R2gtFjhD3J274HIw6Dhnb5o9_vJyDDrjz_17YBv7uTXDBJZ41txHuRs0PLn1GdPU3smHlsUwGvgWe83m2hOdrtkgKbaedZ-eRkfotMHETjV78K1nlSYfhad_lG76ZhHosBn1pHAKjLWmJ8qdrDFbiJ5rJAO0JBBmGEFQDDTsnNfO2VxnlnOpaO2bmv8-eOCdxBzIaQG33qMPiQIMVW0JizWErU-KPZUeKplXDB6GSaw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/377315",
-      "kind": "photo",
-      "timestamp": "2026-12-16T17:13:18+00:00",
-      "created_utc": "2026-12-16T18:16:24.937146+00:00"
-    },
     "Barca_Studio_News/377335": {
       "post_id": "Barca_Studio_News/377335",
       "channel": "Barca_Studio_News",
@@ -6169,6 +6131,64 @@
       "kind": "photo",
       "timestamp": "2026-12-17T05:53:43+00:00",
       "created_utc": "2026-12-17T06:10:48.257699+00:00"
+    },
+    "Barca_Studio_News/377390": {
+      "post_id": "Barca_Studio_News/377390",
+      "channel": "Barca_Studio_News",
+      "caption": "🌟فريق العام 2026 حسب موقع Score 90✅\n❤️ كوبارسي، رودري، لامين من برشلونة.✅\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/WB5dyzlXup892Ar2o_RNffvsTatKch95sJH2-XZ-YLMumBWWkQHeZvFBtLq0XE6jV4XQu8rzAxnmV9ZWqRccpmbzeLiv2IQFsOix9V1hbDEbUiVPiXPxWj9CEWLuGakPz0f8VvgXD52TJJrYL6Rvd9tlmz25cTcb4-3VEqEV-2VlmRm-3jbSy-WTOAB-iaZJQb5pF9Vg8Zd6pfYI1hgBDVHfX0jE1eYexjlVMifYvRHCJap6rE82Jz13F1f3rtFsPkWszzXUyk2GWH6XMxHLu-KbxWRerKQ78ydz9l3ZTQH8UrUYn5rOX1sWms3Oy6CDwV81VlrO0d8f_CFW2JnyDw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/377390",
+      "kind": "photo",
+      "timestamp": "2026-12-17T18:11:10+00:00",
+      "created_utc": "2026-12-17T18:19:37.006076+00:00"
+    },
+    "Barca_Studio_News/377389": {
+      "post_id": "Barca_Studio_News/377389",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#كـارلـوس_مـونـفـورت » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 برشلونة ناقش في اجتماع مجلس الإدارة اليوم إمكانية خوض مباراة ودية في السلفادور.\n💬 هناك اهتمام كبير من حكومة السلفادور، برئاسة نجيب بوكيلة، باستضافة برشلونة، بهدف تعزيز حضور البلاد وصورتها على الصعيد الدولي.\n💬 حتى الآن لا يوجد أي اتفاق أو موعد محدد للمباراة.\n💬 إقامة المباراة تتطلب موافقة هانسي فليك، الذي يعطي الأولوية لراحة لاعبيه ويفضّل تقليل الرحلات.\n💬 ازدحام جدول المباريات وطول الرحلة إلى أمريكا الوسطى يمثلان أبرز العوائق.\n💬 الفكرة مطروحة على الطاولة، لكن الطريق لا يزال طويلاً قبل تنفيذها.\n💠💣💣💣💣💣💣💠",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377389",
+      "kind": "text",
+      "timestamp": "2026-12-17T17:28:51+00:00",
+      "created_utc": "2026-12-17T18:19:37.708188+00:00"
+    },
+    "Barca_Studio_News/377388": {
+      "post_id": "Barca_Studio_News/377388",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#كـارلـوس_مـونـفـورت » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 برشلونة يدرس خوض مُباراة ودية في السلفادور 🇸🇻. \n💠💣💣💣💣💣💣💠",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377388",
+      "kind": "text",
+      "timestamp": "2026-12-17T17:24:53+00:00",
+      "created_utc": "2026-12-17T18:19:38.103460+00:00"
+    },
+    "Barca_Studio_News/377385": {
+      "post_id": "Barca_Studio_News/377385",
+      "channel": "Barca_Studio_News",
+      "caption": "📸تدريبات الفريق اليوم.❤️",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ts1yo8jekmpA3qPhva1qmErzr44qZjYSxvog543TchbA3F7Ul5jLXw31TewQ2yhPFLMEvsCmOA1V1Kl4qS0NbVBxFbMhkw4jIi9hHE9GGIrkrIj_BRivnpn0SmFYE8bPz2A3Ob1UlD8576nt6_YtgZ-o-C_InEYnO9pLavd7i85ukrcDMFpt5AOJarQkul-OjZRVwDS8WHKDOlZPT9e_8uiksi9186gLHAaxDEz8W64n3_0ev76n7f0Je5BMr1TiJKsf1goK0-mGpUOsaIT-gz2pBjaf6ddo0CG6C76CYRWTtxb6LQM2DL54Rc5MTC0jFxFaNjqw_1CkNTbQetW94g.jpg",
+        "https://cdn4.telesco.pe/file/N5o61lNOoVkVDCcUNw932uqjUFKf8JO9cmaTg72zr5IAtP5Tw7O5PXiYom9m5kfszOa_uZoCPt35FouRRXdke_DRDeW5P5wxxhDltJh-GJSaAAt8PXcwdPAbqico9eEmQCEKrqpR6v3JE6bOFLTliLAW9ldUQhaIBM19pz_JWu3WaFTi14Os9axPBUGQO_AQI9ruegn2o2VqJytx4fJ6HdN7pheC5GdOryw19BSRcrRI53PYjqzXr8IbQ7qn8gzFjWOIpmQEbdsoCH3mTAqO5sFs8hB_aScsjViSsYd8A1mAnQYiT7uiOwHgPY3NQ9zLtq-L0rLD_ulfqAzJ8yOg-w.jpg",
+        "https://cdn4.telesco.pe/file/A1tamy6_21cbslwncJo2a10jFKU6qOCikwI98SMpyLwWYep3E6q_KTRG8tdByEJQm3B45izOq9anV4E7l3OOrvcyOdP82XGsQuLs6dmn0U_f_h_dS8vX6-JIcJ9HMvVH3T-sJPzPFDLH6ptJcJ43wUwRjyNZhThiARa1zrhXfVu0LhSRpoeKGj2LfFND_lN5Kzr4xzBz2sXDle1Z6GHAVgvCjV_fwFX3zD2AyJjPvNAhys5bVXHFojYrrtxKP4Vc_xFp8O5GaAY_EeUv4UBaKMKGjwdzXQ5FW-Wjej_9RFR5Z0wA2k0oSyAG-aiPLGMdUDewqmf_5IOKNMrRtB1eiQ.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/377385",
+      "kind": "photo",
+      "timestamp": "2026-12-17T17:18:21+00:00",
+      "created_utc": "2026-12-17T18:19:38.576352+00:00"
+    },
+    "Barca_Studio_News/377384": {
+      "post_id": "Barca_Studio_News/377384",
+      "channel": "Barca_Studio_News",
+      "caption": "• 📲#الــحــســاب_الــرســمــي ← 📲\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ncNkPKgClbMojzlJhahC9644c_KP4jaQpTwqc7uYSYg4lQnAhpjcPgKA1G2P4kI6L4dYreu92KKqt8QWHmW6C-O-fkJiYhGIAtJjDA7fECnL-PobXN1Ff-xH7oUodE5sPOQwqBSbWeYrl_PXGr09_jjnbXJnjiBmYGWhGeltWYh0j70aMogBCgNDesvGXdJPbWwyLq3hSjfEyQySP9OuMM5x7J-GISzO438uqA9dc3OyxyY_x8n6-NfaC-pV0yUNU2XkASwmS32bapf4dnS8mjEp53AL6zcg7KCoPsSjvSi4yLGLYYATyr10DYWqjD5_Ldkbwv_PMvR06B27-y7A1Q.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/377384",
+      "kind": "photo",
+      "timestamp": "2026-12-17T16:51:20+00:00",
+      "created_utc": "2026-12-17T18:19:38.958946+00:00"
     }
   },
   "posted": {
