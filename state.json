@@ -6011,6 +6011,26 @@
     "Barca_Studio_News/377384": {
       "at_utc": "2026-12-17T18:19:38.958964+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/377404": {
+      "at_utc": "2026-12-17T22:16:54.221462+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/377403": {
+      "at_utc": "2026-12-17T22:16:54.730418+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377402": {
+      "at_utc": "2026-12-17T22:16:55.275738+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377401": {
+      "at_utc": "2026-12-17T22:16:55.787146+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377400": {
+      "at_utc": "2026-12-17T22:16:56.527357+00:00",
+      "kind": "text"
     }
   },
   "pending": {
@@ -6189,6 +6209,58 @@
       "kind": "photo",
       "timestamp": "2026-12-17T16:51:20+00:00",
       "created_utc": "2026-12-17T18:19:38.958946+00:00"
+    },
+    "Barca_Studio_News/377404": {
+      "post_id": "Barca_Studio_News/377404",
+      "channel": "Barca_Studio_News",
+      "caption": "- هُناك ليالي و هُنالك 18 ديسمبر .",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ZJSOy1PiZIxzF6X3QjX3bsuggK8--RezZuHEFoZ9yqFW7l0BcujA-vsaBfUeO3dwSnBSsLIIjyx_KwM4-dZTD2dtGwvR0N28ktYMppeo_ZKd3tHZJEp3g4E-4pzoZG3KEL1rccDulE34qC1TDhcDMm9Dvd6G5Bs9sOYaWz7mCjgfiW7xiM_KoN5SS1Sx-FiOL_Q9BFeKU2Jjki_J7jSdrj055AOVTsMv8ZvFyHgXvJKxpaAjGHQ6ctGWL9H05AhOY8LPImlPSOiIYh-64pUiyZOXA5EdAttaNW5IoFXN0aW2Of5ASIJ-qIx2PW6XdVP0u_JTs9qkcSqRyHBrEOjf2A.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/377404",
+      "kind": "photo",
+      "timestamp": "2026-12-17T21:00:16+00:00",
+      "created_utc": "2026-12-17T22:16:54.221440+00:00"
+    },
+    "Barca_Studio_News/377403": {
+      "post_id": "Barca_Studio_News/377403",
+      "channel": "Barca_Studio_News",
+      "caption": "🇪🇸🎙#خـوان_لابـورتـا | #FCB 🔴🔵\n💬 - يمكن الفوز أو الخسارة، فهذا جزء من الرياضة، لكن جماهير برشلونة يمكنها أن تكون على يقين من أن لاعبينا، رجالًا ونساءً، يحافظون على التزامهم الكامل تجاه نادي برشلونة.\n💬 - يجب أن تعلموا أننا سنكون دائمًا إلى جانبكم، وسنواصل دعمكم دائمًا.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377403",
+      "kind": "text",
+      "timestamp": "2026-12-17T20:54:47+00:00",
+      "created_utc": "2026-12-17T22:16:54.730398+00:00"
+    },
+    "Barca_Studio_News/377402": {
+      "post_id": "Barca_Studio_News/377402",
+      "channel": "Barca_Studio_News",
+      "caption": "🇪🇸🎙#خـوان_لابـورتـا | #FCB 🔴🔵\n💬 - لدينا فريق أول لكرة القدم يُبهر الجميع بطريقة ممارسته لكرة القدم، وبنتائجه، وبكيفية دفاعه عن الشعار.\n 💬 - لاعبونا، وهانسي فليك، وديكو، يجسدون قيم برشلونة. \n💬 - نحن نشعر بأننا نمثلهم من خلال طريقتهم في التصرف، ولعب كرة القدم، والفخر بالانتماء إلى برشلونة والفوز.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377402",
+      "kind": "text",
+      "timestamp": "2026-12-17T20:53:37+00:00",
+      "created_utc": "2026-12-17T22:16:55.275718+00:00"
+    },
+    "Barca_Studio_News/377401": {
+      "post_id": "Barca_Studio_News/377401",
+      "channel": "Barca_Studio_News",
+      "caption": "🇪🇸🎙#خـوان_لابـورتـا | #FCB 🔴🔵\n💬 - يقولون لي: \"سيدي الرئيس، نحن نسير على الطريق الصحيح\".\n💬 - ونعم، نحن نسير على الطريق الصحيح، لأن النادي يتحسن اقتصاديًا ورياضيًا وعلى مستوى ممتلكاته واجتماعيًا ومؤسسيًا. \n💬 - لا يزال أمامنا طريق طويل لنقطعه، لكننا نتحسن.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377401",
+      "kind": "text",
+      "timestamp": "2026-12-17T20:52:29+00:00",
+      "created_utc": "2026-12-17T22:16:55.787126+00:00"
+    },
+    "Barca_Studio_News/377400": {
+      "post_id": "Barca_Studio_News/377400",
+      "channel": "Barca_Studio_News",
+      "caption": "🇪🇸🎙#خـوان_لابـورتـا | #FCB 🔴🔵\n💬 - نحن نسير على الطريق الصحيح من الناحية الأخلاقية. \n💬 - في برشلونة، نحاول القيام بالأمور بشكل صحيح، والتصرف بروح المسؤولية، وبالتربية والتمدّن.\n💬 - هناك آخرون لا يستطيعون قول ذلك بالقدر نفسه من القناعة التي أعبّر بها أنا عن هذا الكلام.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377400",
+      "kind": "text",
+      "timestamp": "2026-12-17T20:51:13+00:00",
+      "created_utc": "2026-12-17T22:16:56.527339+00:00"
     }
   },
   "posted": {
