@@ -6135,6 +6135,26 @@
     "Barca_Studio_News/377576": {
       "at_utc": "2026-12-19T17:22:11.170307+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/377697": {
+      "at_utc": "2026-12-19T20:23:35.448325+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377696": {
+      "at_utc": "2026-12-19T20:23:35.800298+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377695": {
+      "at_utc": "2026-12-19T20:23:36.137332+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377694": {
+      "at_utc": "2026-12-19T20:23:36.466903+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377693": {
+      "at_utc": "2026-12-19T20:23:36.797546+00:00",
+      "kind": "text"
     }
   },
   "pending": {
@@ -6316,6 +6336,56 @@
       "kind": "photo",
       "timestamp": "2026-12-19T15:10:49+00:00",
       "created_utc": "2026-12-19T17:22:11.170284+00:00"
+    },
+    "Barca_Studio_News/377697": {
+      "post_id": "Barca_Studio_News/377697",
+      "channel": "Barca_Studio_News",
+      "caption": "خطأ من رافينها تسبب بهدف محقق لولا خوان غارسيا",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377697",
+      "kind": "text",
+      "timestamp": "2026-12-19T20:21:37+00:00",
+      "created_utc": "2026-12-19T20:23:35.448303+00:00"
+    },
+    "Barca_Studio_News/377696": {
+      "post_id": "Barca_Studio_News/377696",
+      "channel": "Barca_Studio_News",
+      "caption": "تصدييييي غارسيااا",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377696",
+      "kind": "text",
+      "timestamp": "2026-12-19T20:21:21+00:00",
+      "created_utc": "2026-12-19T20:23:35.800278+00:00"
+    },
+    "Barca_Studio_News/377695": {
+      "post_id": "Barca_Studio_News/377695",
+      "channel": "Barca_Studio_News",
+      "caption": "من كوبو",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377695",
+      "kind": "text",
+      "timestamp": "2026-12-19T20:20:23+00:00",
+      "created_utc": "2026-12-19T20:23:36.137314+00:00"
+    },
+    "Barca_Studio_News/377694": {
+      "post_id": "Barca_Studio_News/377694",
+      "channel": "Barca_Studio_News",
+      "caption": "ولكن يلغى",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377694",
+      "kind": "text",
+      "timestamp": "2026-12-19T20:20:19+00:00",
+      "created_utc": "2026-12-19T20:23:36.466888+00:00"
+    },
+    "Barca_Studio_News/377693": {
+      "post_id": "Barca_Studio_News/377693",
+      "channel": "Barca_Studio_News",
+      "caption": "الأول لسوسيداد",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377693",
+      "kind": "text",
+      "timestamp": "2026-12-19T20:20:14+00:00",
+      "created_utc": "2026-12-19T20:23:36.797528+00:00"
     }
   },
   "posted": {
