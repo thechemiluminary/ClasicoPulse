@@ -6175,6 +6175,26 @@
     "Barca_Studio_News/377939": {
       "at_utc": "2026-12-20T01:58:38.527703+00:00",
       "kind": "text"
+    },
+    "Barca_Studio_News/377944": {
+      "at_utc": "2026-12-20T07:51:03.945153+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/377940": {
+      "at_utc": "2026-12-20T07:51:04.484704+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377936": {
+      "at_utc": "2026-12-20T07:51:05.640396+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377937": {
+      "at_utc": "2026-12-20T07:51:06.185337+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/377933": {
+      "at_utc": "2026-12-20T07:51:06.734474+00:00",
+      "kind": "text"
     }
   },
   "pending": {
@@ -6337,6 +6357,58 @@
       "kind": "text",
       "timestamp": "2026-12-19T23:38:57+00:00",
       "created_utc": "2026-12-20T01:58:38.527684+00:00"
+    },
+    "Barca_Studio_News/377944": {
+      "post_id": "Barca_Studio_News/377944",
+      "channel": "Barca_Studio_News",
+      "caption": "• 📲#الــحــســاب_الــرســمــي ← [ 📱 ]\n- عاد الساحر🪄\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/M3b_hKWQM4343RYKGh9KyRWlzmpvVELD-Mpt4qtxeqDGdQTdBjbhG4GGilwoUSsOVQIIi77LXLUxG2j2IphppH3Tr__9qNEijek1nGMoUnPc9TLUEWoohJQ7h2Axc8XwYS5UgdciCGW6h8K6qfZpFDP7S6wqy69bZIvsnbWaD3cMpZTKxQyhzqZHXi_DYfMlh3DtfrCiiJPt-cTe4T2uArwLT4r8M5tadpPS6OUz3BJ6TxLtl4Rm-TZtp-9eMwSqv373hsZ7XLMXbVnUqfD8wwqPyoVmf2Ejs8zpZP65A5Tz5x80o86XwZ0ZKOJxUTPNPqcJokgFHjmFQuAiRuYYUg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/377944",
+      "kind": "photo",
+      "timestamp": "2026-12-20T03:54:19+00:00",
+      "created_utc": "2026-12-20T07:51:03.945126+00:00"
+    },
+    "Barca_Studio_News/377940": {
+      "post_id": "Barca_Studio_News/377940",
+      "channel": "Barca_Studio_News",
+      "caption": "3 صالح برشلونة",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377940",
+      "kind": "text",
+      "timestamp": "2026-12-19T23:38:57+00:00",
+      "created_utc": "2026-12-20T07:51:04.484682+00:00"
+    },
+    "Barca_Studio_News/377936": {
+      "post_id": "Barca_Studio_News/377936",
+      "channel": "Barca_Studio_News",
+      "caption": "برشلونة 3-0 ريال سوسيداد ❤️💙",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377936",
+      "kind": "text",
+      "timestamp": "2026-12-19T23:38:56+00:00",
+      "created_utc": "2026-12-20T07:51:05.640378+00:00"
+    },
+    "Barca_Studio_News/377937": {
+      "post_id": "Barca_Studio_News/377937",
+      "channel": "Barca_Studio_News",
+      "caption": "3-0 برشلونة 💙❤",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377937",
+      "kind": "text",
+      "timestamp": "2026-12-19T23:38:56+00:00",
+      "created_utc": "2026-12-20T07:51:06.185316+00:00"
+    },
+    "Barca_Studio_News/377933": {
+      "post_id": "Barca_Studio_News/377933",
+      "channel": "Barca_Studio_News",
+      "caption": "3/0لبرشلونة",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/377933",
+      "kind": "text",
+      "timestamp": "2026-12-19T23:38:55+00:00",
+      "created_utc": "2026-12-20T07:51:06.734453+00:00"
     }
   },
   "posted": {
