@@ -6259,69 +6259,29 @@
     "Barca_Studio_News/378041": {
       "at_utc": "2026-12-21T15:37:17.012577+00:00",
       "kind": "video"
+    },
+    "Barca_Studio_News/378071": {
+      "at_utc": "2026-12-21T22:44:39.004603+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378067": {
+      "at_utc": "2026-12-21T22:44:39.522989+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378066": {
+      "at_utc": "2026-12-21T22:44:40.057725+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378065": {
+      "at_utc": "2026-12-21T22:44:40.607451+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378064": {
+      "at_utc": "2026-12-21T22:44:41.128468+00:00",
+      "kind": "text"
     }
   },
   "pending": {
-    "Barca_Studio_News/378007": {
-      "post_id": "Barca_Studio_News/378007",
-      "channel": "Barca_Studio_News",
-      "caption": "📸🇦🇷ليونيل ميسي يوقّع على قميص برشلونة.👕\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/bv5OEM8WNdrxIz5hcxox06Oj7Y15pQU8l4koONfKp7XacQwmg7f2Hh7wjgOdoj8UNiXCMlMnnzQU_KqsDMBjgz2mp0dDWQ1bGWU6TwGK_P2D-hJVI3A9Dz0VUFSRJbOUVkHM2GbqfOLgmCIqvBoQ7161v_f6pgDENhJc-5x8dEnLGXMU-8B1lqOtI-GRWKpw3GdadBuQwkJMLsdvPOdYMAOys4PyG7eb_lhsq5hnXIFXxXf1NevCwYEyb4RFq9LuZxC7ljNQ21UAtVZW0aH7ps_0-U8CxVCQxrlFsdpHp9Lck3bvTY9H48VZNZheDi8ptVit8TMt_X1IEo_IqOVqqQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378007",
-      "kind": "photo",
-      "timestamp": "2026-12-20T21:23:49+00:00",
-      "created_utc": "2026-12-20T21:24:39.425845+00:00"
-    },
-    "Barca_Studio_News/378006": {
-      "post_id": "Barca_Studio_News/378006",
-      "channel": "Barca_Studio_News",
-      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n◾ - سيحدد الدور الثاني من الموسم مستقبل كريستنسن مع برشلونة.\n◾- رغم أن التوقعات لا تبدو مبشرة على الإطلاق.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/n8IhuLsJNsvFuAkCWvVZDjNq_ar91opit9UPdeVUsyL3fFCEEkV-r2IwR_hxR6muHYCy6aV8BqKtb_iL-81twRX9pGrlDrt3DFlXBTYnVTAt3f5UUBlcB_7OCKkbfju8WXFexBpGAkdB6N370uydf_20ZUqOQ3HS1zTy8gkTQkoyS_SGRDL96d9pkD-NCGmrL8AJIWx6kFJ9tH7X6MybhNTtCRao4_zDQ88xzDWGu9y2zHf7mIZUqK7vklwIrnSEDw-DYFlXlQCWDVGBrX8Z99SYVN_eR1wHh3FVepLPLZBqMDekCf0Tskv-02jZCSQU1I1HCqC2LyX3JbaWTQvnTA.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378006",
-      "kind": "photo",
-      "timestamp": "2026-12-20T20:44:41+00:00",
-      "created_utc": "2026-12-20T21:24:39.923619+00:00"
-    },
-    "Barca_Studio_News/378005": {
-      "post_id": "Barca_Studio_News/378005",
-      "channel": "Barca_Studio_News",
-      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n◾ - بايرن ميونخ مهتم بالتعاقد مع رونالد أراوجو في عام 2027.\n◾ - برشلونة واثق من حصوله على الأقل على مبلغ الشرط الجزائي البالغ 55 مليون جنيه إسترليني € .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/k2pv-oayDkTJMn2jFkoLVgRCQA2fONHOF7zL7Gdb4LxAkTuI598uFk8iXO5VWoM4eeI2sOE-zhp1tjFfz-oJKitKVjn254O0462y0DGCG8TWkqVJUQtSUMhbpk6ctddWD6K2ptmETj4ZaJmjLDsNoCnU0-qqsrPuwEIk9Yn13Wn0dRfEFPWb4T6ElMVk99Sr7L-eWZA5nstgqyfhmce6qsqw9puv8K8KahHE-FlVq42Dv8i9BQF2gMgIJlM2s-5LtC6jZgZgfRJf7c9_WAq09CDh1FiAFgx3PsUHXvjlNsSqkBXlUXVZfn18WGpJaXTWE1btV5IsjK5IYuf7kUg0Xg.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378005",
-      "kind": "photo",
-      "timestamp": "2026-12-20T19:55:02+00:00",
-      "created_utc": "2026-12-20T21:24:40.409562+00:00"
-    },
-    "Barca_Studio_News/378004": {
-      "post_id": "Barca_Studio_News/378004",
-      "channel": "Barca_Studio_News",
-      "caption": "😼🇪🇦",
-      "photos": [
-        "https://cdn4.telesco.pe/file/EblOl7I1lMpuLye_rzJGrqLV7ondm2k-bM3AV_97zrinA1PqwwdM790Cak-n0BqLFwvWl13Un695TKozOx4fJZ-KcnrYK1eCQSgaFEgjBax8l7GfC9EwnB2k8BpHwWwaUxB7njGb3HTD6unGxnESPMmB5Tkj63Yp-sHkTKahPcuREaVG3isZczszEbocWg9CdiUxkweXhT1VPPpz6jVDYPR8eE8VrNKbysihiVHKvTaCZ36-qgIKDsSv519_JVkAkszb5VCf6HWH6jbWx7tNzHp4jL0whiv-YCG3AYVdcqQxfmr-_lXJP7DPta2N0PujOoq2z9hEzlS8ZBC6OI1bBw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378004",
-      "kind": "photo",
-      "timestamp": "2026-12-20T19:41:23+00:00",
-      "created_utc": "2026-12-20T21:24:40.983851+00:00"
-    },
-    "Barca_Studio_News/378003": {
-      "post_id": "Barca_Studio_News/378003",
-      "channel": "Barca_Studio_News",
-      "caption": "🤵🏻🎙️#جـوردي_خــيــل » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n🇩🇰كريستنسن ينهي عاماً سيئاً للغاية.\n💬 المدافع الدنماركي أنهى شهر ديسمبر دون لعب بسبب انزعاجات في عضلة الساق، واستمراره في برشلونة أصبح معقداً للغاية.\n💠💣💣💣💣💣💣💠",
-      "photos": [
-        "https://cdn4.telesco.pe/file/EmG1v6YzHYDA5Kflu0GxGH8i5yzEOKR3IGgw991KQBtCsG_9VlwK580TZ7fFtgyKDjl_E0W4H-FcRCDQZ3AqzPEuR4TcTKjy4qisAiJU__NPEsEgR3UFF46k-1HuhC045TUybIUzfJFBzp0Rr6AdRUJZMP18zHxqKf2uz4YXQLBIXVnsc93ViHjJUQC4pwdJSlq0bhzE8f5GRagmz9BFAWdXIvzmLxAJammZvaVvfpyhPMg0itaUNvGY854apapD0e06KD-7UQNrB9C0Rn42x7BetHk-WaV_8TeDDpsYxULvhH_QSrp63nkBc90fcYevF3RrmHsAknyJx57XneE85g.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378003",
-      "kind": "photo",
-      "timestamp": "2026-12-20T19:37:09+00:00",
-      "created_utc": "2026-12-20T21:24:41.445036+00:00"
-    },
     "Barca_Studio_News/378011": {
       "post_id": "Barca_Studio_News/378011",
       "channel": "Barca_Studio_News",
@@ -6441,6 +6401,66 @@
       "kind": "photo",
       "timestamp": "2026-12-21T14:16:14+00:00",
       "created_utc": "2026-12-21T15:37:16.574042+00:00"
+    },
+    "Barca_Studio_News/378071": {
+      "post_id": "Barca_Studio_News/378071",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#غـابـريـيـل_سـانـز » 𝖬𝖣 🔴🔵\n💬 كوندي, كوبارسي, إريك وكانسيلو.. الرباعي الوحيد المتبقي لفليك في الديربي 👥. \n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn1.telesco.pe/file/qvSxb_zjv_lsZ11GoCEAjkjbxJ_Aukr1Ydz-8oe6It3aMSouYb5Ob0uWa3nc8ThYb9EE8G9sQItbjfeyK-CG0rduWe-gx5sgRgOyMFhNoqIPl36Wra61owIP27QJKZ9hXtdS1YejZKqnQKWwVAmclqPqa7KXTEMGKPaPjp-CHOYc8paPGAjZOu7mnnrlIHoE1_hx-FBFj3zCqvIqq9h2OSOXSHo9G4iW1THdJRpCEWs22y56f9SEr6oaKmX0oYcEz2OYR4nH8syeuPniQLoS_GgVtqPBohvpdr2l3uh3kxs0pHKMc-V7iYbNl95lgN59mWCUnmLd_CcA8yzIChK4Qg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378071",
+      "kind": "photo",
+      "timestamp": "2026-12-21T22:38:03+00:00",
+      "created_utc": "2026-12-21T22:44:39.004580+00:00"
+    },
+    "Barca_Studio_News/378067": {
+      "post_id": "Barca_Studio_News/378067",
+      "channel": "Barca_Studio_News",
+      "caption": "• 🇵🇱📲#فـوتـشـيـك_تـشـيـزنـي ↫ ( 📱 )  :\n💬 - الاستعداد لنهاية العام 🧤🛫 . \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Z-t4fazF9vkTtO1PQsGFnQVSKNKHblveZcH3juK3ik9UrbeeHZeM7KbMaoUO0CdUlNePIMd58VWsDXNushCPcC7-yUuXt_TabVTMujqHs-B01_mQ2hX8VeelTemrZFtpmH48NbskcaDZEsFFE4VBPv5Wu_jJBh5E4YH-n4HU30JQK6X9MFeR2at5A5Ntfj8VhpjwYMk7604TnpGjNSV07f16FuAEQ98IEgF-KhJVgIFCmPcGRPtYhaftdSjFI8x_PrB-5FABeva_hP5X-RuYhF5pgarbvaRFnI2k0zk79DMFQwl4Tdz4j6TN59uUt5M_I_VWayOyjsJQU5cU306PbA.jpg",
+        "https://cdn4.telesco.pe/file/HPtUntKTh39Gu-IEmdkEbOnTvEBpNL2p_oeegW8DySKt4Q-keWVzhzU8csjqns8jvmkhoSNvuM-CBJ0Qtx835bpgs8CYbvpP_p6fqnK84nmV1dIHlpo6jq8X3_p-9MnN60gap1l7OIAaIWHrr9JzIdFs4cNFQG8hB90ovuO7WSVphkVpEiUgxnliP3IhqKlDjLNkSI7OGB9TjuKduXihsNQJksqIL0biyuoqbwWpkQO9DCirDZ_o0kWjKJCmO5hph-vT3SZDFNQv8zcpiAtI2UycK_K8UQAQWXJkGQEBThO69suDjmPz2DPU76ra9iZblbDMlH0Kczvs64DN5UmOng.jpg",
+        "https://cdn4.telesco.pe/file/XGpsCyVW6VE_uLiR7Vpc4dqxhnzJ9QdhSM3Umg6FEPsx_Xwo_vt0zV0mzAyaVVlhdMxxd0WDDT9xTYz--W5G8dKzeQgLOh8G7WvDM3u4Zqo2VLhBixZNwrCnIRv2yrc2z9h7UvOHt8F0D5f-18wg94bjv5wHYkHogvqEkThuwWR991Afgs1aKI8-GFcotSshpGVBQywenRJxEbwDEyB_YcWNS5KmjehiM98GCSuj3vC_vMyV9-GayBmodzx_nYr9iDcDWrKH90v9i5fBzZqtHpFgQl-B_KsgMrqlu_xH-m6KQse63jiU7Fo8L8HuAMn54yqiNZtomK65gjM0GbicqA.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378067",
+      "kind": "photo",
+      "timestamp": "2026-12-21T22:20:31+00:00",
+      "created_utc": "2026-12-21T22:44:39.522970+00:00"
+    },
+    "Barca_Studio_News/378066": {
+      "post_id": "Barca_Studio_News/378066",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#تـومـاس_أنـدريـو » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 - برشلونة في طريقه لخسارة ريان أوغوستو ، الظهير الأيمن البرازيلي البالغ من العمر 19 عامًا واللاعب في ريد بول براغانتينو ، لصالح لايبزيغ المستعد لدفع نحو 15 مليون يورو . \n💬 - الصفقة تكشف أن برشلونة ما زال مرجعًا في اكتشاف المواهب العالمية لكنه يواجه مشكلات خطيرة في تحصينها وحسم ضمها في سوق أكثر عدوانية وتضخمًا .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/M-8nGWQTOTbTdKjm8Tk37IMRuMm8IvPFWvGLrm_l3YL47E2HNX345i67kTKA3eifPCAhv_K7xXsZpi4bQgSFPNfN64AFBPm5Fc1b3kOd6zK0E5MvOJxJqHx_MaT6tIuh-Om9ziGe_vAyqb_YidJE3yqJFkFmHry5fFWFZxRTAjiHR6Ifi9nSNL3uXjxJBkDP_i2O2vIZ5U-Uj2wZustuUY-u24O2PPs2-U0q_1VA5XYzfN2n504x6mTs5YddN6ti2WJOtcVM-ez_-jhvEsoFNgrhex_KueV6Usv6zixMbNc50suggXyZTHDD7nxQ8mTuAb2ugJihT0ZyRdAuZfIfrw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378066",
+      "kind": "photo",
+      "timestamp": "2026-12-21T22:18:33+00:00",
+      "created_utc": "2026-12-21T22:44:40.057706+00:00"
+    },
+    "Barca_Studio_News/378065": {
+      "post_id": "Barca_Studio_News/378065",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#ألـيـكـس_ديـلـمـاس » 𝖲𝖯𝖮𝖱𝖳 🔴🔵 \n💬 - الأسباب الثلاثة للتعاقد مع هالاند والأسباب الثلاثة لاستبعاده : \n• 🤝 الـمـؤيـدة :\n1⃣ - قدرته التهديفية الاستثنائية، بعدما سجل 183 هدفًا في 218 مباراة مع مانشستر سيتي وفق الأرقام المطروحة . \n2⃣ - إمكانية الجمع بين رافينيا، بوصفه مهاجمًا متحركًا، وهالاند، بوصفه مهاجمًا صريحًا متخصصًا في إنهاء الهجمات . \n3⃣ - قدرته على الاندماج في المنظومة دون الحاجة إلى أن يلعب الفريق بأكمله من أجله . \n• 👎 الـمـعـارضـة :\n1⃣ - وصوله قد يغير أسلوب برشلونة القائم على الحركة المستمرة وتبادل المراكز . \n2⃣ - عدم امتلاكه قدرة رافينيا نفسها على الضغط العالي وتكرار المجهود . \n3⃣ - اضطرار رافينيا للعودة إلى مركز الجناح رغم تألقه الكبير كمهاجم صريح .\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/IYpNSi3jGtv0XLup4M4Aw_aliTL0v0iy6HUIl0b63IdvQlle2mH6W49I62mICmXeZwmVrRkN8U8Te31zg5GpNo5h9eUpPbYLYuX9L4d8r3tXlW7oAhFMFFoAXqKCSicqBdJTBRml3JIln9NKtYYSEbKoMkVLHWZGCgbixHPDzGENo7irv_T0tIjGDH5rblY8i9lHDhOkjBc21451R2AgjyFrln2fUg-Qe34-gqYmxos2VkYbZ_86EzfsVQ_a1iha2mCx1gho4Hm7H_SKaJz3Uyd5QQJYU-q9t4vYEL-befUz36lzSVvFv0bJtSRe0H1y-LRFwdKstlntc1ZmJTlK4g.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378065",
+      "kind": "photo",
+      "timestamp": "2026-12-21T22:11:11+00:00",
+      "created_utc": "2026-12-21T22:44:40.607432+00:00"
+    },
+    "Barca_Studio_News/378064": {
+      "post_id": "Barca_Studio_News/378064",
+      "channel": "Barca_Studio_News",
+      "caption": "•📮📄 #صــحــيــفـــة ↫ 𝖬𝖣 🔴🔵\n🎷 - رابطة الحكام لن تقدم شكوى ضد مورينيو بسبب هذا التصريح ❌ . \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378064",
+      "kind": "text",
+      "timestamp": "2026-12-21T20:46:28+00:00",
+      "created_utc": "2026-12-21T22:44:41.128451+00:00"
     }
   },
   "posted": {
