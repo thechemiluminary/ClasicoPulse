@@ -6299,6 +6299,26 @@
     "Barca_Studio_News/378061": {
       "at_utc": "2026-12-22T03:33:06.878216+00:00",
       "kind": "text"
+    },
+    "Barca_Studio_News/378078": {
+      "at_utc": "2026-12-22T10:42:54.080091+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378077": {
+      "at_utc": "2026-12-22T10:42:54.660422+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378076": {
+      "at_utc": "2026-12-22T10:42:55.218595+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378075": {
+      "at_utc": "2026-12-22T10:42:55.790425+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378074": {
+      "at_utc": "2026-12-22T10:42:56.424049+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
@@ -6477,6 +6497,62 @@
       "kind": "text",
       "timestamp": "2026-12-21T18:40:20+00:00",
       "created_utc": "2026-12-22T03:33:06.878198+00:00"
+    },
+    "Barca_Studio_News/378078": {
+      "post_id": "Barca_Studio_News/378078",
+      "channel": "Barca_Studio_News",
+      "caption": "🚨 - طرح برشلونة تذاكر تدريبه المفتوح في 29 ديسمبر على ملعب يوهان كرويف 🏟️ .\n💸 - الأسعار تبدأ من 7 يورو للأعضاء وتصل إلى 10 يورو للجمهور العام، مع تخصيص العائدات بالكامل لدعم مشاريع الرعاية التلطيفية للأطفال في كتالونيا\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378078",
+      "kind": "text",
+      "timestamp": "2026-12-22T09:27:25+00:00",
+      "created_utc": "2026-12-22T10:42:54.080069+00:00"
+    },
+    "Barca_Studio_News/378077": {
+      "post_id": "Barca_Studio_News/378077",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#فـيـرنـانـدو_بـولـو » 𝖬𝖣 🔴🔵\n💬 - قدم هانسي فليك والقائد رافينيا وفيرمين هدايا الأعياد ونهاية العام لطاقم برشلونة تقديرًا لعملهم خلف الكواليس\n💬 - أهدى هانسي زجاجات نبيذ وكافا فاخرة وتشكيلة من التورّون\n💬 - أهدى رافينيا مجموعة من النبيذ والكافا\n💬 - بينما فاجأ فيرمين الطاقم بتشكيلة من اللحوم المقددة الإيبيرية والأجبان الفاخرة\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378077",
+      "kind": "text",
+      "timestamp": "2026-12-22T09:26:35+00:00",
+      "created_utc": "2026-12-22T10:42:54.660405+00:00"
+    },
+    "Barca_Studio_News/378076": {
+      "post_id": "Barca_Studio_News/378076",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#مـيـغـيـل_سـانـز » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 قد يجني برشلونة ما بين 4,4 و5 ملايين يورو من بيع سيرجينيو ديست، بعدما احتفظ بنسبة 20% من بيعه المستقبلي عند رحيله إلى آيندهوفن.\n💬 في ألمانيا يُشيرون إلى إهتمام دورتموند وروما في وقتٍ تبلغ قيمة شرطه الجزائي بين 22 و25 مليون يورو، مع ترجيح أن تتم الصفقة في الصيف لا في يناير.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/BcDloy4_lxBDswDfuUahe68_LWxNGIi0zfFyj-PiL2srODdGRKyVYiIwX1I8eTTvlArjppk5mb5pXvWylFMbKzLUXeaGeRHThTgdqzN4i87bSfQsoFeUbxDIh4g7kv44zjI98hBOOFpJ33NqY7tZMlRShSP3h0rDFsvmToDkVFHEZpJQ0evP8rELMJ1Ipy2lJ70lMa_BvWI01IKQy1S59s72GdXXP04HEu30Umu8wxzxkv73sm23HU7y_CBlQGcF_n1Xd_h2niQzuaMPRnjH7xL_JPPMg8Z1fMC5xRt1BwSMSGVtqIidLyiSCnp_5Ewvn41vDXS6LqB6wdHP6mvN2w.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378076",
+      "kind": "photo",
+      "timestamp": "2026-12-22T07:56:59+00:00",
+      "created_utc": "2026-12-22T10:42:55.218577+00:00"
+    },
+    "Barca_Studio_News/378075": {
+      "post_id": "Barca_Studio_News/378075",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙#خـافـيـيـر_بـوش » 𝖬𝖣 🔴🔵\n✍️«اليد السوداء» لمورينيو لم تعد تنطلي حتى في مدريد.\n💬 يدخل فريقه الشتاء متأخراً بثماني نقاط عن برشلونة في الدوري، لكن خطابه لم يعد ينطلي حتى على جزء كبير من المدريديين في الإعلام.\n💬 انعدام النقد الذاتي والعذر الدائم سمتا مدرب يملك تشكيلة قادرة على الفوز بدوري الأبطال مرتين متتاليتين، لكنه مهووس بأشباح التحكيم وبعيد عن الحد الأدنى من الروح الرياضية.\n💬 ربما بدأ حسم الدوري فعلًا عندما أعاد فلورنتينو التعاقد معه أو عندما اختار رودري برشلونة فليك بدلًا من فريقه.\n💬 ولا ينقصه لاكتمال دور الضحية سوى معاقبة اللجنة له على تلميحاته ضد الحكام.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/ArWjdNNqvr_FoZ18J6plNnLTmBFajKtbIHQUMHK-sOjbcfaSiFk6CrdixUh-XniGKbMtxzfi_ONafk3DPiR6klh7SXvGuol8sQzGjjaAYWm1VY19hY4dEu_Zn0X24aYt7Mo_-Nyoz_5PDKoNfdLHmXBH2UF_sYm7POQcT6JQt-TTVDAfm7Wvfqx2-AGG4ovCw6-yNSErcEOfBU0PrUr3A9OM-DsXytKjTcNYjmYVE8tH5YFG5Vxkm-KKrEmHHB9hKM65S6ELBBX7EDuBivvWs8f7xN28qAfZrQoJUbL8Z0snEesSlKguFfpPFaSGeimwmTjh181s2TyumuLdVpmQQA.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378075",
+      "kind": "photo",
+      "timestamp": "2026-12-22T07:36:09+00:00",
+      "created_utc": "2026-12-22T10:42:55.790408+00:00"
+    },
+    "Barca_Studio_News/378074": {
+      "post_id": "Barca_Studio_News/378074",
+      "channel": "Barca_Studio_News",
+      "caption": "— صـبـاح الـخـيـر 💙.",
+      "photos": [
+        "https://cdn4.telesco.pe/file/QEGYL2pijB4I4Vedu1MrjOi_vOKcVAYNxJnSd0zIFk5_USiep3mLi8hrmFQwj1CMAze31NTOGzWoQ0SKx7pDqT0g7ZNuLMp62U00QMn3OBdVCsy1RRQZPAOa8EZCKIOLknnKrV2wo6k83Xvdv5yjS_NVdT8j-nhvOU00uV2xZ0drzvzKm3GuZAfkKIU8h0WAOEyQG-4QYirdAriSsCpKrdHfG1laFjr7lK7ixEZIYu-ipZOYpLe6dIaexRhbF1pDfZsOl1odyVmrf8_fUUrjQ_CXfe4pVn7IJwaKtzvZPAB2C3nmWn6u_elz_V3kAm1aAmMnXg9uACYKHtNaBPwjUA.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378074",
+      "kind": "photo",
+      "timestamp": "2026-12-22T04:36:30+00:00",
+      "created_utc": "2026-12-22T10:42:56.424032+00:00"
     }
   },
   "posted": {
