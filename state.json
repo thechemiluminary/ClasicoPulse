@@ -6483,6 +6483,26 @@
     "Barca_Studio_News/378255": {
       "at_utc": "2026-12-25T07:22:24.871268+00:00",
       "kind": "text"
+    },
+    "Barca_Studio_News/378341": {
+      "at_utc": "2026-12-25T20:27:20.422080+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378340": {
+      "at_utc": "2026-12-25T20:27:20.779278+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378339": {
+      "at_utc": "2026-12-25T20:27:21.150961+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378338": {
+      "at_utc": "2026-12-25T20:27:21.497301+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378337": {
+      "at_utc": "2026-12-25T20:27:21.851471+00:00",
+      "kind": "text"
     }
   },
   "pending": {
@@ -6657,6 +6677,62 @@
       "kind": "text",
       "timestamp": "2026-12-24T17:29:39+00:00",
       "created_utc": "2026-12-25T07:22:24.871248+00:00"
+    },
+    "Barca_Studio_News/378341": {
+      "post_id": "Barca_Studio_News/378341",
+      "channel": "Barca_Studio_News",
+      "caption": "39 مساهمة تهديفية في عام 2026.. يقدم فيرمين لوبيز أفضل موسم في مسيرته حتى الآن.\n18 هدفًا و21 تمريرة حاسمة، فمنذ عام 2023، يواصل فيرمين تطوير أرقامه وتقديم نسخة أفضل من نفسه في كل موسم.\nفيرمين ليس مجرد لاعب يساهم في تسجيل الأهداف، بل يمتلك طاقة كبيرة في الضغط، والتحرك دون كرة، والتوغل داخل منطقة الجزاء.\nهل توافق على بيع فيرمين لوبيز مقابل 160 مليون يورو؟",
+      "photos": [
+        "https://cdn4.telesco.pe/file/Yo4ZzuHim_UnKM9PD73OkwCrtqvV7JWFEDWtJ1R5BYo-lJiU4Lk_w-9S_Sa7QT2bCYaEQ0LZHzwZ0bsEiTDQClukUplxr-UkVIWO0l-SS3pr60mTkzS2rjDCD7j3WVNdTR2N2y12C-fyq3e5KRSkTAfnSNYzLqyfR9f4slZe_FLGuePvXnZ3d6GsAbbicZNKrc0lp--uZ8dJ-DmZhvzVhp-TSjmzwwK_zp11hRAdc5BQJ0gUrDEBvfchjMmbqQ-e62zNA9i78Eho3uboDJoxXDqNUvHq9-uWGJ64uYdY4USRlMd8t2VgpyZ-G5UEv1VTa-wF16VmZXdhHrwdmIC2aQ.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378341",
+      "kind": "photo",
+      "timestamp": "2026-12-25T20:18:31+00:00",
+      "created_utc": "2026-12-25T20:27:20.422053+00:00"
+    },
+    "Barca_Studio_News/378340": {
+      "post_id": "Barca_Studio_News/378340",
+      "channel": "Barca_Studio_News",
+      "caption": "📸 - رافينها في آخر ظهور 🍽🍳 .",
+      "photos": [
+        "https://cdn4.telesco.pe/file/BX3AqE-cDzliA2eW5NDP7SXL78NGsPdNJZOESyyNjjynGVmAoInhXmlOrZBhyEjuyHvGCUWNFbJgMG47nh0-Vc6BrIdXiuLX5_g7tvTV61CPwiHUGskFMEH3P2ozdru2vz1B8Id0BU-zkW2twTSamHTx_HPbw_iJeBBbvd5Qq-9JLJYSxM7meiUkXaoOQoDcBOfBXQS2pw05n8XcX4_pq_pL7_zb09teDHGAzBKzhjOnXqAz1xkhJkJUUjfVE9kLramXhC1Kj_bDcvz9V3qYgmOQhSxpJAo8gZ8q4-v582X3R9rC-IQLIknkyRKuDMEJrJ2nfUcILMRfqt_sn0fefA.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378340",
+      "kind": "photo",
+      "timestamp": "2026-12-25T19:49:21+00:00",
+      "created_utc": "2026-12-25T20:27:20.779257+00:00"
+    },
+    "Barca_Studio_News/378339": {
+      "post_id": "Barca_Studio_News/378339",
+      "channel": "Barca_Studio_News",
+      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n🔹- تقارير قادمة من إيطاليا تُشير إلى أن إنتر ميلان وميلان سينافسان برشلونة على صفقة رود نيستاد 🚨🚨.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378339",
+      "kind": "text",
+      "timestamp": "2026-12-25T18:38:42+00:00",
+      "created_utc": "2026-12-25T20:27:21.150942+00:00"
+    },
+    "Barca_Studio_News/378338": {
+      "post_id": "Barca_Studio_News/378338",
+      "channel": "Barca_Studio_News",
+      "caption": "— معلومات الشاب إلياس الهداوي ⤵️ :-\n• المركز: قلب الدفاع\n• القدم المفضلة: اليُسرى\n• مواليد 2008\n• الطول: 1.87م\n• قائد منتخب المغرب U20\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/W6fTUJQSg3nu59bBegCr9Gd4tPq7BMsywkZndfBrtZepfROUmdaQvu5bgoxNhTY9xzrd9ccQtZIcSd9Uuitzn3IAvWhyjVDTqu4SsmXsz9U1J9Qym-VyBCvNBKGCbzlpirvHdwPJSGNyl7Oc5b5J19rMt7xMCMaEbIbw_y7WCWEK0dSBxO8NzfPIR0PakdfCjG18qkPemc2CMC9Xpyy3XaSbvckA8AdLHCIlifWJXVr3Rw3_9QmVfL1wE6_JwoDOp2tKkYz1BS49lfqRulyvYNnd6pIDZEH9FBaDon8WfxWbKnr0cYaMFvacwmj7NAIHipps8annhF_e_fZ-4MqeRw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378338",
+      "kind": "photo",
+      "timestamp": "2026-12-25T17:29:06+00:00",
+      "created_utc": "2026-12-25T20:27:21.497282+00:00"
+    },
+    "Barca_Studio_News/378337": {
+      "post_id": "Barca_Studio_News/378337",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#مـيـغـيـل_سـانـز » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 - حسب التقارير القادمة من المغرب، برشلونة يحقق تقدم ملحوظ في مفاوضات التعاقد مع إلياس هداوي من أكاديمية محمد السادس 🚨🚨. \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378337",
+      "kind": "text",
+      "timestamp": "2026-12-25T17:19:32+00:00",
+      "created_utc": "2026-12-25T20:27:21.851452+00:00"
     }
   },
   "posted": {
