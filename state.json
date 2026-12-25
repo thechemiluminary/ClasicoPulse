@@ -6443,68 +6443,29 @@
     "Barca_Studio_News/378264": {
       "at_utc": "2026-12-24T20:49:58.599076+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/378269": {
+      "at_utc": "2026-12-25T00:54:58.929012+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378263": {
+      "at_utc": "2026-12-25T00:54:59.246210+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378262": {
+      "at_utc": "2026-12-25T00:54:59.563482+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378261": {
+      "at_utc": "2026-12-25T00:54:59.893222+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378260": {
+      "at_utc": "2026-12-25T00:55:00.223310+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/378204": {
-      "post_id": "Barca_Studio_News/378204",
-      "channel": "Barca_Studio_News",
-      "caption": "• 👤📲#كـريـم_اديـمـي عـبـرَ↫[ IG ] :\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/ktQ7lOKwOQErNJd-Cwi-uMJFLzokHYiehjGA7PP0SDADQEBUisqT6f9h8FZcyvTiZpKUNZrPTH5fXxqq_EDxXklPEyzdqR9DEQI5LhcFA-JDcWYMgH9WsPWFAialf-cVft1wQWlzzzWM_BDYMcfD-LOK2tzk-7z7DJ2HntjGWPdfvS5zUAjNUrqeVYgXbzTrxIBXbKss2LhgWqRSgSuf9GnSqIJbB-clPYg6w38dfmYN2J4vFSH39dMvFCm0vEahdgjEr9cVmYFClsOdRUrADnIn4iUIn8tBS87sf66HIP3Iu19Cah2Ufu7pSQo_ntICBKxNfK8rM_9qF-fGUx8Rew.jpg",
-        "https://cdn4.telesco.pe/file/O5Kg1bO7GC2nK7g9QXtPTSfuCq6-w7sWcByF3jdLxhclo515ODV2dwRw0PyqQPFv5PFOOQLqwylkc6byYexYAPivrVu1GnpvhxcznVO6B4UnkQ2roNn05t_SlVKyByHGCsJezv7AFdDVMyMcNzDKMhRRAyaT0gh0FMv3kQ-5rvnWWq-dUz55p2N3zQ6JOMd0yHS86Ccp4K0l9u9BUNTNmUh3jMvt0HWqeAU_5uQ6gzZ9-7CFxapKc7y8L-h1SAOkZW53FkB2_l6wX24FFze652vqQRbpHeClNrck2wKbG1GgSGL0TOW6qJJZE12OMCnQdCIWgB_4VDCWiC1zmAMmKw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378204",
-      "kind": "photo",
-      "timestamp": "2026-12-23T21:31:34+00:00",
-      "created_utc": "2026-12-23T21:35:38.976158+00:00"
-    },
-    "Barca_Studio_News/378203": {
-      "post_id": "Barca_Studio_News/378203",
-      "channel": "Barca_Studio_News",
-      "caption": "• 👤📲#لامـيـن_يـامـال عـبـرَ ↫[ IG ] :\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/HYzEwhUsMszEaVPX66R4oyfao5maerDREwSJQFDTm4ntg-HUyJeBiIqGJrt7KRjz-4944l_1gJrKVGouL1lk4UBk4kqGfoco1qJqKZDNZGHjk8GEA82mCrMlb9TRMtQ3iaju2jzQ_jynKT5o0Zyk1YQe8vSkBg49V_qIawtQl2upDm-dmAznB0WzBPPe4q2CKIpxzuOIghjksCiOYpuKPDaFHL69xc13ry4qSBR9qTh20vxP_BiMtsEknknM0a-5SKHOLH6W7C0Ft7nOVft2w9KajMCG5I46iXTJFXjz5gatOuum5GnPQOG95xLAZQ5PeRcLDBbdoodeMd-gzrgW8A.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378203",
-      "kind": "photo",
-      "timestamp": "2026-12-23T21:24:28+00:00",
-      "created_utc": "2026-12-23T21:35:39.424215+00:00"
-    },
-    "Barca_Studio_News/378202": {
-      "post_id": "Barca_Studio_News/378202",
-      "channel": "Barca_Studio_News",
-      "caption": "• 👤📲#حـمـزة_عـبـدالـكـريـم ↫[ IG ] :\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/JRnjWA9zGuri0rwmk2og0mFi3YJryZf8C9ZLVONjXaq70K4EoHGo2h7a-zS1BRP_KO3YpTYZjc8Yk52L9Yb4GQxgXrlS8fovxMOciuZKQgJ0btoi-5X6GLmv_xue4Mbfq6f7uXUR8fraeXSDmTB248d1pH4NBOdxP0_-X-IkgHjxwlE2H5AhD6HPYDmjwe7du9WVnMSf3RsqezpJZc-HeI_uIfXTo0NdTCCKHDWK93ok-RPziXswBGKpUp4HY3MosTXjIeD2lEDU5r86nFXwDjvVncyiGrPkdC-u3pzyoizlH5v15qoqCBRElXL70d5FZR4eCdLPbpqo_WzOFmMvSw.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378202",
-      "kind": "photo",
-      "timestamp": "2026-12-23T20:19:05+00:00",
-      "created_utc": "2026-12-23T21:35:39.879667+00:00"
-    },
-    "Barca_Studio_News/378201": {
-      "post_id": "Barca_Studio_News/378201",
-      "channel": "Barca_Studio_News",
-      "caption": "TV3 |\n▫️ - لجنة الانضباط في الاتحاد الإسباني توقف جيرارد مارتن مباراة واحدة فقط\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/378201",
-      "kind": "text",
-      "timestamp": "2026-12-23T19:33:29+00:00",
-      "created_utc": "2026-12-23T21:35:40.341028+00:00"
-    },
-    "Barca_Studio_News/378200": {
-      "post_id": "Barca_Studio_News/378200",
-      "channel": "Barca_Studio_News",
-      "caption": "• 🇪🇸📲#حـسـاب_الـلـيـغـا_الـرسـمـي ← [ 𝕏 ]\n▫️ - عيد ميلاد مجيد يا إريك غارسيا، وسعادة غامرة! ✨\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/NcGZ_CH5B-csxioEg6BaybBrTyjyFDRdwme-SKyvHhqIRYg8dsEQZESMKYDRG156pV2PIR6ctKfgfsYml1NjE7hBRSNrz-Rxvdgir2aNU4qe436gsuW4NnBibNqKFEcpEAJUddryTun91KT5xjx_ERH1qHK1Cdh-SYaPpdrA6U1YTvgc5MyjInZazb_Yzoo3NNGlwDuwJoqhrbMcAwCU-ixy_WD3cNO92QJtm_5XspOe_aPfLMHOcu6XSqsD7r_8uUZUXVdBSEQKcpDO8iDNeQ2VSeMohOl8RrY7P4Fq8u4EGDjmjQ0ArwXeQ5l4inFwf-C1YOa9uY5UHyZrZgZ6eg.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378200",
-      "kind": "photo",
-      "timestamp": "2026-12-23T19:20:07+00:00",
-      "created_utc": "2026-12-23T21:35:40.794415+00:00"
-    },
     "Barca_Studio_News/378222": {
       "post_id": "Barca_Studio_News/378222",
       "channel": "Barca_Studio_News",
@@ -6622,6 +6583,64 @@
       "kind": "photo",
       "timestamp": "2026-12-24T19:07:22+00:00",
       "created_utc": "2026-12-24T20:49:58.599060+00:00"
+    },
+    "Barca_Studio_News/378269": {
+      "post_id": "Barca_Studio_News/378269",
+      "channel": "Barca_Studio_News",
+      "caption": "— 📸 لامين يامال مع ديوماندي 👀",
+      "photos": [
+        "https://cdn1.telesco.pe/file/HEzrAzKqfe6impaFEmQ5dRrE8qGvMdPpKu0VKFc69ydM384WDeMWEcpvtBAMi5m-gehI9rNs9t0aRmhg9NEIj3yxUHLlT9yBB6ttEzXraTdE5Czbm3AjvZQ_KzqSiIDCcpvIazweIwW_QzuxVnDq2cipDJ4otJIjP8y4x4oWgr3AVYTyawd34izeaVOsNUElZefXhDPnjnVPn74Wrb74OsiHdPQLbVgan06ZP55PywIjUi56wgE-d5b10o1pDC313rdnUUx9p4m3UVfPvH0lw_38GDyxduFSXpSPq3D12J0N-_NaScFRYdm0RxXJYNJcNYXWbcstfH6KDoZ7Nsw4Cg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378269",
+      "kind": "photo",
+      "timestamp": "2026-12-24T22:30:25+00:00",
+      "created_utc": "2026-12-25T00:54:58.928983+00:00"
+    },
+    "Barca_Studio_News/378263": {
+      "post_id": "Barca_Studio_News/378263",
+      "channel": "Barca_Studio_News",
+      "caption": "🎙تحدياتك لعام 2027⁉️\n🇧🇷🎙#رافـيـنـهـا_ديـاز | #FCB 🔴🔵\n💬 لا أرى أن تحدياتي تقتصر على الجانب الرياضي فقط، بل تشمل الجانب الشخصي أيضاً، لأنك عندما تضع نصب عينيك الفوز بكل شيء مع برشلونة فإنها تصبح تحديات شخصية تجعلك شخصاً أفضل وأعظم.\n💬 أهدافي وتحدياتي سواء الرياضية أو الشخصية، تتمثل دائماً في الفوز بكل شيء مع برشلونة، بكل شيء.\n💠💣💣💣💣💣💣💠",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378263",
+      "kind": "text",
+      "timestamp": "2026-12-24T19:04:46+00:00",
+      "created_utc": "2026-12-25T00:54:59.246193+00:00"
+    },
+    "Barca_Studio_News/378262": {
+      "post_id": "Barca_Studio_News/378262",
+      "channel": "Barca_Studio_News",
+      "caption": "🎙هل كنت تتوقع تقديم هذا المستوى في مركز رأس الحربة.⁉️\n🇧🇷🎙#رافـيـنـهـا_ديـاز | #FCB 🔴🔵\n💬 لا لا. انا أعمل كثيراً من أجل الفريق، وعندما يكون الفريق في حالة جيدة يصبح التسجيل أسهل باعتباري المهاجم رقم 9 واللاعب الأكثر تقدماً في الخط الأمامي، لكنني أحتاج إلى الفريق.\n💬 عندما يكون الفريق في حالة جيدة، أحاول أن أكون في أفضل درجات التركيز والدقة حتى لا أهدر الفرص، وأحاول استغلال كل فرصة تتاح لي لتسجيل هدف.\n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn4.telesco.pe/file/FDhWlujunMe3p-JwW8D-L8z0sjrdu9Uhz8mOw7ZPYxwZDum4FkMs3_xMgylntFYp4maL7PEOnATicBwb9P6LrpBnax3fad02cfqidNO8_OTjmwuuy5VuRQ_4DrjCRP28s1iY-8hBEkqwjAjnEVSy3ZsaGGQp6qydFojmMOp3s3ehzAeGp0wW_iLrIePz-71OrVH3jATcD5IxTr0rxVid1Jbr5EQp-Sa_ZZV2tXMnWevaPMrY4uuc6qYgmYe7rVLOW4u8fbaJU3y6YgAM1lqdqPZ9myIKPEEBvK7ZA8I7e6ym6CeYVzCattiVigR0hDjWhvPyxPsVzM9_DZZO6NEVNw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378262",
+      "kind": "photo",
+      "timestamp": "2026-12-24T19:02:46+00:00",
+      "created_utc": "2026-12-25T00:54:59.563464+00:00"
+    },
+    "Barca_Studio_News/378261": {
+      "post_id": "Barca_Studio_News/378261",
+      "channel": "Barca_Studio_News",
+      "caption": "🎙هل تعتقد انك قادر على الوصول الى 50 هدف مثل ميسي⁉️\n🇧🇷🎙#رافـيـنـهـا_ديـاز | #FCB 🔴🔵\n💬 إذا واصلت تقديم المستوى الذي أقدمه حالياً، فالوصول إلى هذا الرقم ليس أمراً مستحيلاً. لكن تسجيل 50 هدفاً في موسم واحد ليس أمر معتاد.\n💬 يحاول الناس مقارنتي بميسي، لكن بالنسبة لي لا مجال للمقارنة. إنه لاعب من مستوى آخر، ومن عالم مختلف تماماً.\n💬 بالنسبة لميسي فتسجيل 50 هدف أمر طبيعي، لكنه في الحقيقة ليس أمراً عادياً، فهذا إنجاز لا يحققه سوى عدد قليل من اللاعبين.\n💬 إذا تمكنت من تسجيل 50 هدفاً، فسيكون ذلك بالنسبة لي مصدر فخر كبير.\n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn4.telesco.pe/file/uHeqwM0-wY8ZfpRoLO90rKBZgKp-zS3W1MKHhrswkfn6Dnpzah6GIZvYqTtOX85fjuTc2NGjOzrc1oYV57SIlWZ4uFR0HZ9PFiGLX-WFh8COiB4gzlkGKmCSsAEWsHYouaAy29yWrCEhOMObScv9QC23adx7SnO8DmmTBW1wygQ7MZ3GruU1CM3Jt86MuJlS8jdBwZ4QjZ7_SaT2E4HedOydbIM3YxK_WY07Pn8Q0QVfk8V10TPq-qbWL39z6NCeJ8cDWZgDaZwpEKoYaO2MQOY1eR4CXrzrryMWx5BWSN_TQSQOApeFIMFfLONByTAEAqR2P2En6soqhnOfXIRYxw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378261",
+      "kind": "photo",
+      "timestamp": "2026-12-24T19:00:48+00:00",
+      "created_utc": "2026-12-25T00:54:59.893206+00:00"
+    },
+    "Barca_Studio_News/378260": {
+      "post_id": "Barca_Studio_News/378260",
+      "channel": "Barca_Studio_News",
+      "caption": "🎙 هل لديك رقم معين من الأهداف تريد الوصول اليه⁉️\n🇧🇷🎙#رافـيـنـهـا_ديـاز | #FCB 🔴🔵\n💬 لدي أرقام محددة دوّنتها، لكن لا يمكنني الإفصاح عنها حتى لا أجلب سوء الحظ. أستطيع القول إنها تتجاوز 30 هدف، لكنني بدأت وضع هذه الحسابات بعد أن بدأت تسجيل الأهداف.\n💬 في البداية كان الرقم أقل، لكنني قررت لاحقاً رفع سقف طموحاتي قليلاً. إنها أكثر من 30 هدف. وربما أخبركم في نهاية الموسم ما إذا كنت قد وصلت إلى هدفي أم لا.\n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn4.telesco.pe/file/flu61VdXtu-xnxyFqnOFVaGcy3Xs17C-aCHhSyUMNfEYimjhzQFOMdxOEeriMMLdQyXOffk6wR6k9kTrv0T-8lcx8dTAFixmRJKtdLMsoEX3udWLqS8iESINmIOQy0jmVZwEuT31PbeFrriKHinNfjAsPJKwZjzXmU_xUObLckyLWJCCgf1cvMuWYLKyyy-OzM3fnNnjMHQdOhXqUM4FTl1mpuZt63vgLpGOWQpHtmX3UB_EINndTrQuLmlH0t8UFSDH_oqV6dZXEn0XXNkmG0Q4taZGe7mw6JSF4DuWhcVavdGZ6GP_pJoHljeuzHBJekGifoXj3KiP-mg5FB6lNg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378260",
+      "kind": "photo",
+      "timestamp": "2026-12-24T18:58:17+00:00",
+      "created_utc": "2026-12-25T00:55:00.223293+00:00"
     }
   },
   "posted": {
