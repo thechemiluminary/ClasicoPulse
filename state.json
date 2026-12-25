@@ -6463,6 +6463,26 @@
     "Barca_Studio_News/378260": {
       "at_utc": "2026-12-25T00:55:00.223310+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/378259": {
+      "at_utc": "2026-12-25T07:22:23.549664+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378258": {
+      "at_utc": "2026-12-25T07:22:23.883544+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378257": {
+      "at_utc": "2026-12-25T07:22:24.221616+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378256": {
+      "at_utc": "2026-12-25T07:22:24.543199+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378255": {
+      "at_utc": "2026-12-25T07:22:24.871268+00:00",
+      "kind": "text"
     }
   },
   "pending": {
@@ -6641,6 +6661,62 @@
       "kind": "photo",
       "timestamp": "2026-12-24T18:58:17+00:00",
       "created_utc": "2026-12-25T00:55:00.223293+00:00"
+    },
+    "Barca_Studio_News/378259": {
+      "post_id": "Barca_Studio_News/378259",
+      "channel": "Barca_Studio_News",
+      "caption": "🇧🇷🎙#رافـيـنـهـا_ديـاز | #FCB 🔴🔵\n💬 عندما وصلت إلى هذا النادي لم أتخيل يوماً أن أصبح القائد الأول لبرشلونة، لأن ذلك كان يبدو بالنسبة لي أمراً بعيد المنال، بل حلماً بعيداً جداً.\n💬 أن أتمكن من تحقيق هذا الحلم هو أمر يمنحني شعوراً رائعاً للغاية. أشعر بفخر كبير وامتنان عميق لتحقيق ذلك.\n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn4.telesco.pe/file/rzEHKCo6D3Pm4_z9_J-3jaUmixOiSjqnp8kfmKT98PEJk-CH2p_8UHLB6iGjvDpIn1g5f4cDooaTi3hXw8MduwldAkLVxQmTNHw8cXQfbZ6CzZGKeHjySACYOSese8o-D1AKvQat43lpv51nQwPdsxNXUeKI4uSdjZipm4sICWNVIdQXbOWrYjNK33iLGzX8f_7k6wcsoNqZGHYrBm2-iiCfjXRoBFkjlCFI6BpNa__z2YoQ3lpJ3-6-7rHoObnPXg0JNqVmkZLz7N2SVGivVxbk1H9u_uXNm6eZtdTeOd1AsAVkQs6zRjWhPL7A6p_Okir0csSq4A5vjEgsNxxQMQ.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378259",
+      "kind": "photo",
+      "timestamp": "2026-12-24T18:56:15+00:00",
+      "created_utc": "2026-12-25T07:22:23.549641+00:00"
+    },
+    "Barca_Studio_News/378258": {
+      "post_id": "Barca_Studio_News/378258",
+      "channel": "Barca_Studio_News",
+      "caption": "اللاعبين الاكثر قياما بـ مراوغات ناجحة خلال سنة 2026 مع أنديتهم:\n1️⃣ لامين يامال — 197 مراوغة ناجحة 🥇\n2️⃣ جيريمي دوكو — 156\n3️⃣ يان ديوماندي — 156\n4️⃣ مايكل أوليسيه — 127\n5️⃣ أنطونيو نوسا — 119",
+      "photos": [
+        "https://cdn4.telesco.pe/file/eoX7mfNI0QMNdz0dcy_kLhn7x-MwfapjGEIbIiXyF9ukfb8TWURtbLTv2WizWA91Coa3C4kc4hoExNUiKy7S_c5zsVJNTuBB8buK-f-dyL-2MUIqHA2josa8N7p238AJlPTcN6fp0IvfLTpWVX5RC_ZSxx16d9Hs46kVxep5ggCuaJkJV5cV8JiumffgZnpxsJyvlYyZnHE399NT9fvqO04JoH1FwQJgQAfeoGmupFwuT42_7ZaI6DMaMBkmQ8w3R17D-ny7HbIaR7fUqPCzVOeWomp2WeYcylkeyxlDy8VMmFBET9j163VZKJNCcdNYSYyyH86YWuhnCdyaKCUQYw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378258",
+      "kind": "photo",
+      "timestamp": "2026-12-24T18:21:17+00:00",
+      "created_utc": "2026-12-25T07:22:23.883524+00:00"
+    },
+    "Barca_Studio_News/378257": {
+      "post_id": "Barca_Studio_News/378257",
+      "channel": "Barca_Studio_News",
+      "caption": "• نهاية لقاء هانسي فليك مع صــحــيــفـــة » FCB# 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/XtxPsP589mbmEXIjamFxBvz3DOhiqjnRRd-PLTBqNQ2uS_ZtTwVreivNPm_Xa1NZJbzF5tANRNmYbmeL2Ccbic8P9KerNGSpO-2qgXd4N7SItidu9SWdHtt9gUe56H5CnTX77h7PteCbf6DscxAlZuWdAa_jkh8hQBSg43ErMMriTv0H7VXjGyBDEttpoCtvoyFfOl35qnAUhrNO89FDm7P7YS2ZGF5j5cjHEcgrn4WI3yx2cMDtOXU_EMSSVQ7qhijIqjiGBXkKuWrJreTmWkp8cvCm1JUWJIZ0ij3BgvAkrn999Ro9_eWtFpzbxQmCzUnzGahJQkIhcLxbw197gw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378257",
+      "kind": "photo",
+      "timestamp": "2026-12-24T17:40:07+00:00",
+      "created_utc": "2026-12-25T07:22:24.221596+00:00"
+    },
+    "Barca_Studio_News/378256": {
+      "post_id": "Barca_Studio_News/378256",
+      "channel": "Barca_Studio_News",
+      "caption": "🇩🇪🎙#هـانـسـي_فـلـيـك | #FCB 🔴🔵\n​💬 - حسناً، أعتقد أن الجميع يحب دوري أبطال أوروبا أو يركّز عليه. نحن أيضاً، بالطبع، لأنه أكبر كأس يمكن الفوز بها\n💬 - ولكن أيضاً، إذا فزنا بالدوري للمرة الثالثة توالياً، فسيكون ذلك مذهلاً، للنادي أيضاً\n💬 - لكن في النهاية، إذا كان لا بد من اختيار واحد، فربما يكون دوري أبطال أوروبا\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378256",
+      "kind": "text",
+      "timestamp": "2026-12-24T17:31:49+00:00",
+      "created_utc": "2026-12-25T07:22:24.543180+00:00"
+    },
+    "Barca_Studio_News/378255": {
+      "post_id": "Barca_Studio_News/378255",
+      "channel": "Barca_Studio_News",
+      "caption": "🔰 — الأمنيات في 2027 ‼️\n🇩🇪🎙#هـانـسـي_فـلـيـك | #FCB 🔴🔵\n​💬 - أعتقد أنه سيكون من الجيد للجميع أن تهدأ الأمور قليلاً. على المستوى الشخصي، المهم هو الصحة: لي، ولعائلتي، ولكن للجميع أيضاً. وبالطبع للنادي\n💬 - أعتقد أننا سنواصل اللعب بشكل جيد جداً بحيث يكون جميع البرشلونيين سعداء. سيكون النادي سعيداً، ولكن الكوليز سيكونون سعداء أيضاً بأداء اللاعبين. وهذا سيعني أننا سنفوز بالألقاب أيضاً، وهذا ما نريده\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378255",
+      "kind": "text",
+      "timestamp": "2026-12-24T17:29:39+00:00",
+      "created_utc": "2026-12-25T07:22:24.871248+00:00"
     }
   },
   "posted": {
