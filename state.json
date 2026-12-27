@@ -6603,70 +6603,29 @@
     "Barca_Studio_News/378430": {
       "at_utc": "2026-12-27T14:48:47.595658+00:00",
       "kind": "text"
+    },
+    "Barca_Studio_News/378442": {
+      "at_utc": "2026-12-27T19:13:52.566439+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378441": {
+      "at_utc": "2026-12-27T19:13:52.944206+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378440": {
+      "at_utc": "2026-12-27T19:13:53.309930+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378439": {
+      "at_utc": "2026-12-27T19:13:53.703986+00:00",
+      "kind": "text"
+    },
+    "Barca_Studio_News/378438": {
+      "at_utc": "2026-12-27T19:13:54.114569+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/378404": {
-      "post_id": "Barca_Studio_News/378404",
-      "channel": "Barca_Studio_News",
-      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬- مدير الكشافة جواو أمارال يحافظ على تواصل دائم مع روود نيستاد ووكلاء اعماله\n💬- برشلونة مستمر بمراقبة نيستاد والهدف هو التعاقد معه الصيف المقبل\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/R0L5EWiCSEsUGgUaGvEUgA1fmPxmX1rHJbpUBPvuzER_3ujWGPUVRUwS6UvsxA9OkQBmR--2970zG4fGXPoylvOqnx1PxsxGPlXgGo8EGhWNrWlyE-ixBmPHDyk4G31q16sdlaP_nk3rte46tVDb5yi1YH45so8-zyvrPzccM0hK2zThQqAZkY1QXOmbgD284yXXUNeq6EIud6iWhnrovvHAgoEHZs4-1iW2bVgvy-ZFjX9MGwLzLUq5LhgMnl2oTA_gWH7f24qfJ6qUV642OglGqyJu4l8G-HBuD4eWV3b6PGL3baeu26uXwB4h1L72cjH5yVVpgetvT1PzdRpwXg.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378404",
-      "kind": "photo",
-      "timestamp": "2026-12-26T18:07:52+00:00",
-      "created_utc": "2026-12-26T18:21:13.147695+00:00"
-    },
-    "Barca_Studio_News/378400": {
-      "post_id": "Barca_Studio_News/378400",
-      "channel": "Barca_Studio_News",
-      "caption": "• 👤📲#لامـيـن_يـامـال ↫[ IG ] :\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/vpw0tohD-DBDemcVaHo_MAZ2RoYo7_25YMoPqICHQwkXwW3KhLjkdKEFlrhdp8qDtl18pKYoJyBlpZIWazWtPAmH1O0oAAxu6Th3sBuXRJfOHIUPJSy_AkGgsi0dsKVxCBaLcQhHP5nZzH5nhsqNgcmEns_lg7cvifOGnwRzROTTL_WpwmCU8UwJXLl_JggHGlpZYldllmwiYlC7iAtopdU6Wvvke4QbSc6wrey0CEN6dDFfJ0IdaJfhR0aSz-xxgfyz2Hm8HyJKrqz3tXKFkC3m_T3z9Au0JutFV2eRIZXT24ynZxbyh-qnkvCoZlsh1hz84T9KN4Z1sHduDAKzlw.jpg",
-        "https://cdn4.telesco.pe/file/Aep6L12LY4NDd4nptlg02VllXNg7YIf-iWhU7RdLNVHmoMiaG56Xzw1oVGxrVFVDomTiXWD4Ezho_9s8mvBGhtZ1dqVNpmfTawJ-ctnJgREcceM3_dGfmUCf-R3QeK5eDJlFtl1zzneQYQQkaQRWyasRr2fMZNdGlBfqMBMnsrfn2jJ_YND0Z6ndvvvwx5SjoyM2k7IRdvprmKQ56CD9vL_DAsRZkupQ6afEu7eilrTAlcAX_JdfQRMHhq7EelQ0mdgV6KQjhmqxas9iUwegYofYA_JSg_02ckBt6v2hNNNLVD97gchU6MX9GgvlwGelx3HTIfgiJGWdjNR4i0KM8w.jpg",
-        "https://cdn4.telesco.pe/file/X6SUDh5pOkFe1fGnhN9yEXMwEKZM-UyffNlqxxkR5HnDGutQPd-9iAzUeOjqb3pGD3i-a3d6S1--OfF6mpYK9ExMi2QMCIvBmVuK2Y02bwe3yCY35GENE35wQJZeFyEyj8bNfhS7_QWdPE6JeN2fCZaAQjrXSEBPfdVRSaPBUt19Tq3pKD9ylHJq_vTOj8ml3D2m7b1l9DAMyGluSjrYx2xAFUJZMDGuWVaO1pR_Ef4coeKXwwStgOl1m_fBNC_31RrAAlHBaIksAQ9CSjkHoXIVbwbYxmnmlmiXHbfL6u1FO9eS1sB-k6MPxH9TC069ezAxApim6ZvR1RJ29q44wg.jpg",
-        "https://cdn4.telesco.pe/file/LB8ok_NEj4Gjz2vUz-mvcIAG4rSJSTrMzbRa5wOPkwIYGa3Aly3b33eNlLwGkwVw3pzt5jvXc6yM_GdlIoI_smfrKW321kbzFgcz9AJEU9ccPoHUnnErEAM2l3KgOqVLgo7Vnnfm-UkKnKS0oom9iZYeTqRuc6AYt4ZWQ5Is9ON4qZ-lRr46HZq3XCahuKnITxtm4uNhINvcLpt6mNrUfxDPSjO1ZElBk2kSQ2YsWMqTDsgRPk_y2mQL9tRubLVt6-ZBvL3e_pk6iKtghTnRpTe_Bq2w7jog1bflADld02WUaDBDg7nmtHzylKpwcHzvaGoiE--plETp9pYjZX5LoA.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378400",
-      "kind": "photo",
-      "timestamp": "2026-12-26T17:54:57+00:00",
-      "created_utc": "2026-12-26T18:21:13.498247+00:00"
-    },
-    "Barca_Studio_News/378396": {
-      "post_id": "Barca_Studio_News/378396",
-      "channel": "Barca_Studio_News",
-      "caption": "🚨📑 #خـــبـــر » FH 🔵⚪\n⚽️- برشلونة يستعيد قميص موسم 2001-2002 بتصميم كلاسيكي خاص لمواجهة راسينغ سانتاندير في أبريل 2027\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/DIbUn6RUaKSkzLXKAJmu4rVL93o0hhhHkzl4b3SCdZbPDGzKMB5IQytTjgDvhx_HD3NZ0NFqCvLWB0em20SgBoeV7VXheB8tJrGEv0q6iwNtWNAoYGPstXXI__6bW__Qvy_GhQYy3N_oES92bKiNpfLSgCLuvvLT9vyxrl3utsELI-_Nm3nPny_IuWcXLp6Bg6GxXcPztRxVao22_koRPmSWzl7_yBf0h9Xm4Hta3Onc0Ux1UC1tKgst9-KOsIsLk_n2c7EnJiAxu7equPkHR2pHPweGnaHpuGLhklnurDRqnWRZJefJmiyoMbDD3KcxxpAqEb7r69CwtrZJNM78zQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378396",
-      "kind": "photo",
-      "timestamp": "2026-12-26T17:52:01+00:00",
-      "created_utc": "2026-12-26T18:21:16.148049+00:00"
-    },
-    "Barca_Studio_News/378394": {
-      "post_id": "Barca_Studio_News/378394",
-      "channel": "Barca_Studio_News",
-      "caption": "🤵🏻🎙️#هـوغـو_سـكـوشـيـا » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n— برشلونة من الانهيار إلى القمة.. وريال مدريد بلا ألقاب لعامين ❌👀.\n💬 - كانت عودة برشلونة ثمرة الاعتماد على المواهب الشابة القادمة من لا ماسيا، التي أصبحت طوق النجاة الحقيقي للنادي، بفضل لاعبين مثل لامين يامال وكوبارسي وغافي وفيرمين.\n💬 - يعود السبب الأكبر إلى هانسي فليك الذي نجح في توظيف اللاعبين وصناعة فريق يقدم كرة قدم ممتعة ويحقق البطولات.\n💬 - اليوم، يتصدر برشلونة الدوري الإسباني بفارق 8 نقاط عن ريال مدريد، بعدما حقق لقب الليغا في الموسمين الماضيين.\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
-      "photos": [
-        "https://cdn4.telesco.pe/file/ZY301BeUk-9gsRPimOqXr21CTb1NXg-zHFeHxZJCNb4MPDZHT1hOTQ8ygOQRfom3ehKXOTkKfbn9LW_tWKQ4kySsLBO55KfH2OtndyO8JuZVWt1FRa0n4Gd7Ec1WYFr_Bc_6ubd_QHr8D6Cb4Jo2_Op9l77855K65ofeDa7n1txezz_o3AE2uzjb-DEmVuTueUtHAydvL46wrUQrXkQjb-fyyXulVOdVmIf5SyF1du2QoDwBo4eH6hd4HPJPgbWKtuihis1xqx3FRI7psOCpH3AxjRRLjU6K2NstM8ezocLa2Vj_cDcXUwSI5fXQ9TWzDfwiHI5gQkFLC2gp11ZFoQ.jpg"
-      ],
-      "post_url": "https://t.me/Barca_Studio_News/378394",
-      "kind": "photo",
-      "timestamp": "2026-12-26T17:14:04+00:00",
-      "created_utc": "2026-12-26T18:21:16.549570+00:00"
-    },
-    "Barca_Studio_News/378393": {
-      "post_id": "Barca_Studio_News/378393",
-      "channel": "Barca_Studio_News",
-      "caption": "- 🚨🚨 فابريزو رومانو يؤكد الخبر ☑️.",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/378393",
-      "kind": "text",
-      "timestamp": "2026-12-26T17:12:47+00:00",
-      "created_utc": "2026-12-26T18:21:16.890999+00:00"
-    },
     "Barca_Studio_News/378414": {
       "post_id": "Barca_Studio_News/378414",
       "channel": "Barca_Studio_News",
@@ -6783,6 +6742,60 @@
       "kind": "text",
       "timestamp": "2026-12-27T13:18:35+00:00",
       "created_utc": "2026-12-27T14:48:47.595642+00:00"
+    },
+    "Barca_Studio_News/378442": {
+      "post_id": "Barca_Studio_News/378442",
+      "channel": "Barca_Studio_News",
+      "caption": "•📮📄 #صــحــيــفـــة ↫𝖲𝖯𝖮𝖱𝖳 🔴🔵\n— 🔗 أحد أسرار النسخة الجديدة من جول كوندي موجود في مضمار ألعاب القوى في فيلانوفا إي لا جيلترو، حيث يكمّل تدريبات النادي بتمارين السرعة. \n— 🔰 من المعتاد أن يؤدي سلسلة لمسافة 500 متر، أي أكثر من دورة حول المضمار، وأن يرتدي حذاء المسامير. \n— 🔰 التغيير بدني وذهني معاً، ومن أبرز أمثلته مباراة سرقسطة، التي كان فيها الأفضل في خط الدفاع. \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn1.telesco.pe/file/QdIma4RQUwjeceCOut-RjYChx-jFdyxYKn-6z7iXRMnioyij1n3ngpdmw5uQP-PrBETp-s8UdRSC_s-ztBcsC65s78yDJENQBRVH7_SH8khhv7nLXzoNnux9nuPVzSk1onc1KNRxR6I-_LpgMPLhYRSai6gu1XYQeulLE3rXLm3EKkZwNxd_2Ee2GgLui6a3csZibFPowsvFuW_wH4sz2sxBt7_VJjAkWmJsDygD_FuI_pDhNYVId1QgmJHj6TwOfiQ-voTK2J-UcuGaOftoEIjZZh_zQvcHIEewyD4NN5qh8DidFzSYEJjKfDgurNIIf_Z0Bu7SWlIMaIXfDmq0iw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378442",
+      "kind": "photo",
+      "timestamp": "2026-12-27T18:28:31+00:00",
+      "created_utc": "2026-12-27T19:13:52.566418+00:00"
+    },
+    "Barca_Studio_News/378441": {
+      "post_id": "Barca_Studio_News/378441",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#كـارلـوس_مـونـفـورت » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 عندما تعقدت صفقة جوليان ألفاريز، ومع الانتقادات التي وجهها أتلتيكو مدريد لطريقة تحرك برشلونة، فعّل النادي خطته البديلة بالتوجه نحو لاوتارو مارتينيز. \n💬 سافرت الإدارة الرياضية إلى مدريد، وبعد الاجتماع مع محيط رودري والتأكد من استحالة صفقة ألفاريز تقريباً، التقت وكيل لاوتارو، أليخاندرو كامانيو، لقياس إمكانية إتمام الصفقة؛ ورغم حسن النية، كان التشخيص واضحاً بأن الفرص ضئيلة جداً. \n💬 لتجنب تكرار الانتقادات، تحرك برشلونة بحذر وسأل إنتر أولاً عبر اتصال مباشر من جوان لابورتا برئيس النادي بيبي ماروتا، لكن الرد كان قاطعاً برفض البيع نظراً لارتباط اللاعب بعقد وعدم وجود حاجة مالية\n💬 بعد نحو أسبوع واحد فقط من إغلاق إنتر الباب، وتحديداً في 16 أغسطس، طرق برشلونة باب غابرييل جيسوس، وأثبت الخيار البديل قيمته الفنية وانسجامه مع مستوى رافينها التنافسي. \n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378441",
+      "kind": "text",
+      "timestamp": "2026-12-27T18:14:41+00:00",
+      "created_utc": "2026-12-27T19:13:52.944171+00:00"
+    },
+    "Barca_Studio_News/378440": {
+      "post_id": "Barca_Studio_News/378440",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#فـيـكـتـور_غـونـزالـيـس » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 - رغم أنه من غير المرجح حتى اليوم أن يتمكن برشلونة من تنفيذ عملية كبيرة في يناير، يواصل النادي تمشيط السوق بحثاً عن قلب دفاع يمكنه تعزيز خطه الدفاعي\n💬 - من دون بيع مهم مثل أليخاندرو بالدي، الذي يزداد رحيله بعداً، يفتقر برشلونة إلى هامش كافٍ، وقد يؤجل ضم قلب دفاع من المستوى الأول حتى الصيف ما لم تحدث مغادرات كبيرة أو تظهر فرصة سوقية\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378440",
+      "kind": "text",
+      "timestamp": "2026-12-27T17:10:29+00:00",
+      "created_utc": "2026-12-27T19:13:53.309915+00:00"
+    },
+    "Barca_Studio_News/378439": {
+      "post_id": "Barca_Studio_News/378439",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#الـفـريـدو_مـارتـيـنـيـز » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 - الإعتقاد داخل ريال مدريد بأن انتقال هالاند إلى برشلونة أصبح أكثر احتمالاً من انضمامه إلى فريقهم\n💬 - وجود مبابي يعارض امكانية انضمام هالاند الى ريال مدريد\n💬 - برشلونة يترقب احتمال فرض عقوبة بحق مانشستر سيتي مما يفتح الباب أمام امكانية انتقال هالاند إلى برشلونة\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [],
+      "post_url": "https://t.me/Barca_Studio_News/378439",
+      "kind": "text",
+      "timestamp": "2026-12-27T17:08:01+00:00",
+      "created_utc": "2026-12-27T19:13:53.703970+00:00"
+    },
+    "Barca_Studio_News/378438": {
+      "post_id": "Barca_Studio_News/378438",
+      "channel": "Barca_Studio_News",
+      "caption": "🤵🏻🎙️#كـارلـوس_مـونـفـورت » 𝖲𝖯𝖮𝖱𝖳 🔴🔵\n💬 - من لعب بوكسينغ داي إلى الاستمتاع به في عطلة: هكذا هي حياة أنتوني غوردون في برشلونة\n💬 - يسكن قرب البحر في غافا مار، قرب منزل ليفاندوفسكي السابق، بحثاً عن الهدوء والقرب من المدينة الرياضية والمشي على الشاطئ\n💬 - يعيش حياة عائلية مستقرة وناضجة بروتين صارم للعناية بجسده واستشفائه وراحته حيث يصل مبكراً برفقة شقيقه في سيارة رينج روفر\n💬 - يُحب السوشي في مطاعم يابانية راقية بالمنطقة العليا وأمسيات غاراف وكوبولا ديل غاراف وليتل بيتش هاوس \n💬 - أثار اهتمامه بالثقافة المحلية إعجاب الجماهير وميمز وصلت إلى غرفة الملابس، وهو يضحك مع مزاح زملائه وسعيد بحياته الجديدة دون اشتياق إلى مطر نيوكاسل\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/DgyEFxS3_D-cLGYqW0XHp-yFZAdsOuYh4O_8E-tmJV3vWH1kaijGrJw7co2CPxMTFeqbSL6MZP8fD66uM9iugKVDOq5gUIKQKPGiFPEgNmz3KUIvgjqn6Uwc_zuZdz17n-JtrktenXC8XarthoZmWQRHg6Z45MKva0lcU9w1cMJh5DT_DQVqc--P3jvetfGE4uI9UxPBG04En8i0tDgkzc_yvDIzJ8b44KB9LuZ7m82uzRrMFrHqUqLuuJWZlJfIGKEr7AEgLV6A_hEajQzzkngXELv9CszKAlBi3Vq0Y0PconasCrsK0jfIvVPjI31jy6EHfPCwIOA0gzwmD1hsRg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378438",
+      "kind": "photo",
+      "timestamp": "2026-12-27T17:07:53+00:00",
+      "created_utc": "2026-12-27T19:13:54.114552+00:00"
     }
   },
   "posted": {
