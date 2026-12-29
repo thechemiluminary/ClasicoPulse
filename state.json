@@ -6715,6 +6715,30 @@
     "Barca_Studio_News/378587": {
       "at_utc": "2026-12-29T11:32:09.483688+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/378646": {
+      "at_utc": "2026-12-29T19:02:39.355463+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378645": {
+      "at_utc": "2026-12-29T19:02:42.143977+00:00",
+      "kind": "video"
+    },
+    "Barca_Studio_News/378644": {
+      "at_utc": "2026-12-29T19:02:42.680023+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378643": {
+      "at_utc": "2026-12-29T19:02:43.228737+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378642": {
+      "at_utc": "2026-12-29T19:02:43.639695+00:00",
+      "kind": "photo"
+    },
+    "Barca_Studio_News/378641": {
+      "at_utc": "2026-12-29T19:02:44.116245+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
@@ -6841,6 +6865,66 @@
       "kind": "photo",
       "timestamp": "2026-12-29T08:17:23+00:00",
       "created_utc": "2026-12-29T11:32:09.483668+00:00"
+    },
+    "Barca_Studio_News/378646": {
+      "post_id": "Barca_Studio_News/378646",
+      "channel": "Barca_Studio_News",
+      "caption": "🚨📑  #خـــبـــر » TV3 🔵⚪\n🔼🔽استطلاع | \n 🤔- هل ستُشرك خوان غارسيا أساسيًا يوم السبت أمام إسبانيول❓\n✔️ نعم — 42%\n❌ لا — 58%\n🔵 @Barca_Studio_News 🔴\n➖➖➖➖➖➖➖➖➖➖➖",
+      "photos": [
+        "https://cdn4.telesco.pe/file/l15zbj5brLRYCXZY9npm9WVsP2PjNBgXNyOKil5Z1f6JUh0P5FfZw3MJ4uXs-lmj0t-ibNm5tt5b8Km65Ryes8ioWuLUIFS8P-EC0EeaaX-hIuLHltINfIxCKqrcEYMyddosi7GYFMr9CBs5ww3BC0mrOj24q0iXau4UOsQW6pSyHJLEY_-Ru3CNbIwES1SCEWHtWmTULrsz94A-rdZC1LhIJxAcWVONhfPM0nwLmPI8IZs0LfTrkpwzL1ySOb0-4ec2mBi2QKD7eLw75MgZebUY6ikI7FLbda0LdKxl_xjQY4QOgihQCZ39GvQX7OFE1yHU-bb0gq14dw4m48Cj8Q.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378646",
+      "kind": "photo",
+      "timestamp": "2026-12-29T18:46:48+00:00",
+      "created_utc": "2026-12-29T19:02:39.355438+00:00"
+    },
+    "Barca_Studio_News/378644": {
+      "post_id": "Barca_Studio_News/378644",
+      "channel": "Barca_Studio_News",
+      "caption": "📊 - #حــســب »»»° Who Scored :\n👥 - فريق السنة في الليغا حسب ⭐️ . \n• 🇪🇦 جوان غارسيا ✅. \n• 🇵🇹 جواو كانسيلو ✅. \n• 🇪🇦 ايريك غارسيا✅. \n• 🇪🇦 فيرمين لوبيز ✅. \n• 🇧🇷 رفينيها دياز ✅. \n• 🇪🇦 لامين يامال ✅. \n💠💣💣💣💣💣💣💠",
+      "photos": [
+        "https://cdn4.telesco.pe/file/gER4quZQK-LxbUkRr44aj0hfcRjwhax3G3FW920Rm0fnwOImn29WFHbPpT2XqqkHIQYVCkckpb8bDZjCsxGw8GLY6CcI-v-fLzYGP4v3v8EfpIXEd-2fTGhIQ2pMMM46H5T_XGvMZAasoYT0Xa21ZCklnLasNx6DytVo-swycQknHHXTpylBnXp6RrbM75iINxPpD8va2i7FCWSqKt4ER6a4pDnBBnSucn30-G8xOvCXyvbtvwFcNEr98-tfALQik-UIXJVFyZ5N1se7lQWGYspVjaknsumN1kd9eG-bs-5vWn601sbDL5EaQigjbSAuYYP6nKLa054lfdKrltc6pg.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378644",
+      "kind": "photo",
+      "timestamp": "2026-12-29T18:34:41+00:00",
+      "created_utc": "2026-12-29T19:02:42.680004+00:00"
+    },
+    "Barca_Studio_News/378643": {
+      "post_id": "Barca_Studio_News/378643",
+      "channel": "Barca_Studio_News",
+      "caption": "👤 - الأمير حاضر 🫅🏼.",
+      "photos": [
+        "https://cdn4.telesco.pe/file/vnfaz4rfUaWDyst1d7DO4n8DbgGcI8H48ceYCM5vGI4KvGFnkreqGAc3YKyocFqLw_oPoYUrAMFq4yV_Rv7XvMvl6VqhnHmY1IsHVEzU-cF9DJ9n278vmGtLbs6pbC8rnG6T1Es9o6k44KdWVYkq16BhCLh62oWJ2ZanNd6YlTobBj9-BJb3fHXAxaXbCm3zphEUJNdAg7WfD45a0RJhb5JBSpco8fNQrFYn_PWekGdf1sMvoX_O_c9h0Nwm2quUb3TrN4_aPOEvKxvEpEbYp54313RwOay_nJK1M-8mSN_l0kziZ-36dBQB2CIBSfhkqzf7b6MbUMQobUYmMD-RiA.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378643",
+      "kind": "photo",
+      "timestamp": "2026-12-29T17:59:55+00:00",
+      "created_utc": "2026-12-29T19:02:43.228699+00:00"
+    },
+    "Barca_Studio_News/378642": {
+      "post_id": "Barca_Studio_News/378642",
+      "channel": "Barca_Studio_News",
+      "caption": "🇩🇪 - المستر واللاعبين من التدريبات 👥 .",
+      "photos": [
+        "https://cdn4.telesco.pe/file/dnNs7Px7danVqpQcDz-7wdSNmxhFp--H78v7iwz4tW8o1rUGkHnmkZPV8zz3mgtYdRpD8QEs40bD4vM1Qqt0OxVmFGgZBQqrgd__KZc7kMgBjqLIjc9_gC9vmu0akaj9QpYBPm68x1uzicOLT_42DHIHp0j1iXtREHkTYCyVHDVCT3byMqTOz99kBv8mDDlMlWP0H_rFMxd3Fg5kQ3g8GCUbJQbizncMa0Qlcwx3-c6bkmPkQ0_Jh1HXaA9igjsCPJzbw8aDaMnVdzZBfjyaNvYoC5h7Mj0wIY0K5x24vQrP67ommj9UZ7-7c0RC_BJanq_jj9IMKDec18tpXnYq_Q.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378642",
+      "kind": "photo",
+      "timestamp": "2026-12-29T17:57:52+00:00",
+      "created_utc": "2026-12-29T19:02:43.639675+00:00"
+    },
+    "Barca_Studio_News/378641": {
+      "post_id": "Barca_Studio_News/378641",
+      "channel": "Barca_Studio_News",
+      "caption": "❤️.",
+      "photos": [
+        "https://cdn4.telesco.pe/file/nbuBmLzkCA145xv6scwTfGqXQnuVPnVcGV16imrNMeYU14j-t6Uj_oIUe3PcmuumzRDFappW-7VrENDteehE9wXhkMz_ZjGUwTKKqgyhZeNX6vqhK8YfaLpmW7-H0LxbHSVS6DFA6mgowComr0jJ0endn00NOyZ2Tz3CHp2L8JN6Vb2YEJniADTuZFwWdhiKZhWcKEoA28PEWSlPS08uwzpG2E3B-r-CkxwxyJgnG9YPz_36N0wv39sWfi9kfbd9zeZ2F40mzu6G_hffyQX8a0OIf_gmZryUUad7Y6q1fBgLM-JTKqyJtWBaPdZ-XYUtcpRJg5RQSWEqqaTZ1WIuiw.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/378641",
+      "kind": "photo",
+      "timestamp": "2026-12-29T17:53:51+00:00",
+      "created_utc": "2026-12-29T19:02:44.116224+00:00"
     }
   },
   "posted": {
@@ -7076,6 +7160,9 @@
     },
     "Barca_Studio_News/378590": {
       "at_utc": "2026-12-29T11:32:08.682720+00:00"
+    },
+    "Barca_Studio_News/378645": {
+      "at_utc": "2026-12-29T19:02:42.143998+00:00"
     }
   },
   "ads": {
