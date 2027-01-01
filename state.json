@@ -6923,49 +6923,13 @@
     "Barca_Studio_News/378981": {
       "at_utc": "2027-01-01T18:27:14.571902+00:00",
       "kind": "photo"
+    },
+    "Barca_Studio_News/379001": {
+      "at_utc": "2027-01-01T23:58:46.433283+00:00",
+      "kind": "photo"
     }
   },
   "pending": {
-    "Barca_Studio_News/378894": {
-      "post_id": "Barca_Studio_News/378894",
-      "channel": "Barca_Studio_News",
-      "caption": "نلقاكم في مسابقة أخرى قريبة ❤️ .",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/378894",
-      "kind": "text",
-      "timestamp": "2026-12-31T21:38:09+00:00",
-      "created_utc": "2026-12-31T22:17:23.309287+00:00"
-    },
-    "Barca_Studio_News/378893": {
-      "post_id": "Barca_Studio_News/378893",
-      "channel": "Barca_Studio_News",
-      "caption": "و إلى هنا نهاية المسابقة، نتمنى أنها اعجبتكم، كانت بـ أقل التحضيرات لكي تكون سريعة \nسنة سعيدة مرة أخرى ❤️ .",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/378893",
-      "kind": "text",
-      "timestamp": "2026-12-31T21:36:53+00:00",
-      "created_utc": "2026-12-31T22:17:23.823084+00:00"
-    },
-    "Barca_Studio_News/378892": {
-      "post_id": "Barca_Studio_News/378892",
-      "channel": "Barca_Studio_News",
-      "caption": "رامي✅\nاحمد✅\nعلي✅\nحمزة✅\nباقر✅\nكرم✅",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/378892",
-      "kind": "text",
-      "timestamp": "2026-12-31T21:35:48+00:00",
-      "created_utc": "2026-12-31T22:17:24.271755+00:00"
-    },
-    "Barca_Studio_News/378891": {
-      "post_id": "Barca_Studio_News/378891",
-      "channel": "Barca_Studio_News",
-      "caption": "ويلبيك",
-      "photos": [],
-      "post_url": "https://t.me/Barca_Studio_News/378891",
-      "kind": "text",
-      "timestamp": "2026-12-31T21:35:27+00:00",
-      "created_utc": "2026-12-31T22:17:24.798242+00:00"
-    },
     "Barca_Studio_News/378899": {
       "post_id": "Barca_Studio_News/378899",
       "channel": "Barca_Studio_News",
@@ -7143,6 +7107,18 @@
       "kind": "photo",
       "timestamp": "2027-01-01T15:57:46+00:00",
       "created_utc": "2027-01-01T18:27:14.571885+00:00"
+    },
+    "Barca_Studio_News/379001": {
+      "post_id": "Barca_Studio_News/379001",
+      "channel": "Barca_Studio_News",
+      "caption": "بسبب عودة الحرب بالمنطقة \nاللهم اجعل هذا البلد وكل بلداننا العربية وكل المسلمين والمظلومين في العالم آمنين برحمتك يالله \nنتمنى أن تبقى جميع بلداننا بخير \nكادر استوديو برشلونة يتمنى لكم السلامة 💙♥️",
+      "photos": [
+        "https://cdn4.telesco.pe/file/grcV1BFKzRAWOdcbKDuDzwNeb1qgdvzW6CD6jsVly_1GTRPdyIT1B-eeMSD2DBQFQnHqspo__3GSD3gDv-nkRj4BkYq3w5XsdpoFaNVKO0C5cp0WcuILM6cyFeYbg-lIhipvEWStAzQtzTCAneEfMIs-kCx9KyzT63edOUFwt9Tq6FfpNDDjxTjEuYmtRkeShx7TG6M5tQ2dmmbiMd-7grhGN-y0MibGXmwgzbrYb8QkXZMoj1ytXJTWSIhg75XU4bUyJGcUuXEl3HnqfacKFfJd0CLFOxS8rYW5Cu4SPUjM3w-9HSQtn42-01VTVL8j5vWizlBAYR4EJUO1v6d25g.jpg"
+      ],
+      "post_url": "https://t.me/Barca_Studio_News/379001",
+      "kind": "photo",
+      "timestamp": "2027-01-01T23:58:28+00:00",
+      "created_utc": "2027-01-01T23:58:46.433257+00:00"
     }
   },
   "posted": {
